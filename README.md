@@ -1,131 +1,61 @@
-# The Context Engineering Handbook for LLMs and AI Agents — companion code
+# The Context Engineering Handbook for LLMs and AI Agents — Companion Code
 
-Code for the book **The Context Engineering Handbook for LLMs and AI Agents** (AI at Work series) by **Rajesh Ranjan Mahapatra**.
+Official companion repository for **The Context Engineering Handbook for LLMs and AI Agents** (Definitive & Visual Editions) by **Rajesh Ranjan Mahapatra**.
 
-Repository: <https://github.com/rajesh1008/context-engineering-code>
+- **30 chapter-wise workspaces:** [`chapters/ch01/`](chapters/ch01/) through [`chapters/ch30/`](chapters/ch30/)
+- **Enterprise `contextlab` platform:** [`contextlab/`](contextlab/) (24 modules covering constrained optimisation, ContextIR, formal contracts, TLA+, BM25/IVF-PQ/MaxSim, bitemporal SHACL/PROV-O graphs, MVCC/OCC/Outbox, MCP OAuth 2.1, A2A v1.0, TOCTOU action boundaries, OpenTelemetry GenAI, resilience, economics and benchmarks)
+- **Formal specification:** [`specs/ContextAdmission.tla`](specs/ContextAdmission.tla)
+- **Deployable reference stack:** [`deploy/`](deploy/) (Dockerfile, docker-compose, SQL DDL, OpenTelemetry Collector, Terraform, Kubernetes)
+- **Five-level mastery capstone:** [`capstone/mastery_capstone.py`](capstone/mastery_capstone.py)
+- **Legacy chapter labs preserved intact:** `ch01/` through `ch51/` (100% backward compatibility)
 
-## What's here
-
-- `contextlab/` — the small library the book grows chapter by chapter: retrieval, chunking, vector stores, embeddings registry, memory, freshness, citations, assembly, budgeting, compression, caching, defences, evaluation, observability, governance and more. Its own tests live in `contextlab/tests/`.
-- `chNN/` — one folder per chapter lab. A typical folder holds `lab.py` (the experiment the chapter reports), helper modules (the Lakeshore Mutual stand-in corpus, models and scenarios), `test_chNN.py` (the checks behind the chapter's claims), `conftest.py`, and `output.txt` or `out/` (the reference output printed in the book).
-
-All examples follow **Lakeshore Mutual**, a fictional regional property insurer. Every company, policy, claim and person in the data is invented.
-
-### Deterministic stand-in models
-
-The labs do not call hosted models. Wherever the book needs a model (a reader, planner, embedder, reranker, judge or attacker), the lab uses a **deterministic stand-in**: a small, seeded, rule-based model whose behaviour is calibrated to the effects the chapter describes. That keeps every number in the book reproducible on a laptop, free and offline. The chapters say plainly which parts are real (parsers, indexes, token counts, databases, timings) and which are stand-ins. A few optional side scripts run real open models (for example `ch12/real_models.py`) and need extra packages and downloads.
-
-### Real-model empirical track
-
-`contextlab.empirical` runs the same experiments against real hosted or locally
-served models (OpenAI-compatible endpoints, including vLLM, SGLang, llama.cpp
-server and Ollama, and the Anthropic Messages API) and records every call with
-the provider's own token counts. It is tested offline; no real-model results are
-shipped. Start with `ch04/README.md`.
-
-## Requirements
-
-- Python 3.11 or newer (tested on Python 3.13).
-- Linux or macOS; Windows should work under WSL.
-
-## Setup
+## Quick Start
 
 ```bash
-git clone https://github.com/rajesh1008/context-engineering-code.git
-cd context-engineering-code
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-```
-
-`requirements.txt` covers every lab and test. The optional packages listed at its end are only for the real-model side scripts.
-
-## Running
-
-Run every test from the repository root:
-
-```bash
 pytest -q
 ```
 
-Run one chapter's tests, or its lab:
+Run any individual chapter from the 30-chapter edition:
 
 ```bash
-pytest -q ch17
-cd ch17 && PYTHONPATH=..:. python lab.py
+python3 chapters/ch01/run_chapter.py
+python3 chapters/ch30/run_chapter.py
 ```
 
-Running labs from inside the chapter folder with `PYTHONPATH=..:.` works for every chapter (it puts `contextlab/` and the chapter's own modules on the path). A root `conftest.py` keeps each chapter's modules separate, so chapters that reuse module names such as `lab` or `standin` can all be tested in one `pytest` run.
+## Chapter-Wise Code Map (Chapters 01 to 30)
 
-### Chapter notes
-
-- **ch10** — the 34 fixture PDFs (300 pages) and `corpus/truth.json` are not stored in the repository. They are rebuilt deterministically by `python ch10/make_corpus.py`, and the chapter's `conftest.py` does this automatically the first time you run its tests. The OCR results are shipped in `ch10/corpus/ocr_cache.json`; re-running OCR (`ch10/ocr_all.py`) needs `rapidocr-onnxruntime`.
-- **ch13** — needs `lancedb` and `pyarrow` (in `requirements.txt`). The trained LanceDB indexes (`out/frozen/`, about 130 MB) are not stored here. The first `python lab.py` (about five minutes) trains and freezes a build of its own; LanceDB index training is not seeded, so the untuned engines' lost/gained counts may differ slightly from the book, while the tuned index results repeat. See `ch13/README.md`.
-- **ch25** — `snapshot/` is a pinned copy of the book's code that the code-map lab reads; `gold_jedi.py` needs `jedi`.
-- **ch31** — real token counts use `tiktoken` (`o200k_base`), which downloads the encoding on first use. Without `tiktoken` the lab falls back to an approximate count and its output will differ from the book.
-- **ch34, ch38** — run the lab from the chapter folder with `PYTHONPATH=..:.` as above.
-- **ch36** — the optional DSPy test is skipped unless `dspy==3.4.1` is installed.
-
-## Chapter index
-
-| Ch | Title | Code | Tests |
-|---:|---|---|---|
-| 1 | From Prompts to Context | [`ch01/`](ch01/) | yes |
-| 2 | An End-to-End Context Project | [`ch02/`](ch02/) | yes |
-| 3 | How the Model Reads the Window | [`ch03/`](ch03/) | yes |
-| 4 | Context Rot, Measured | [`ch04/`](ch04/) | yes |
-| 5 | Long Context or Retrieval: When the Window Is Enough | [`ch05/`](ch05/) | yes |
-| 6 | Instructions | [`ch06/`](ch06/) | yes |
-| 7 | How Instructions Break | [`ch07/`](ch07/) | yes |
-| 8 | Writing Instructions with the Experts: The Rulebook as Context | [`ch08/`](ch08/) | yes |
-| 9 | External Knowledge: What Counts as Evidence | [`ch09/`](ch09/) | yes |
-| 10 | Parsing and Chunking: The Unglamorous Half | [`ch10/`](ch10/) | yes |
-| 11 | Documents at Scale: Fifty Formats, Quality Scores and Confidence | [`ch11/`](ch11/) | yes |
-| 12 | Retrieval from First Principles | [`ch12/`](ch12/) | no |
-| 13 | Vector Databases and Indexes in Production | [`ch13/`](ch13/) | yes |
-| 14 | Embedding Models: Choosing, Adapting and Migrating | [`ch14/`](ch14/) | yes |
-| 15 | Similarity Is Not Authority | [`ch15/`](ch15/) | yes |
-| 16 | Structured Data as Context: Text-to-SQL, Semantic Layers and Tables | [`ch16/`](ch16/) | yes |
-| 17 | Knowledge Graphs and GraphRAG: Relationships When Passages Are Not Enough | [`ch17/`](ch17/) | yes |
-| 18 | Agentic Retrieval | [`ch18/`](ch18/) | yes |
-| 19 | Multimodal Context: Photos, Diagrams and Voice in the Packet | [`ch19/`](ch19/) | yes |
-| 20 | Workshop: Rebuilding Lakeshore Retrieval | [`ch20/`](ch20/) | yes |
-| 21 | Memory: Giving the System a Past | [`ch21/`](ch21/) | yes |
-| 22 | How Memory Breaks | [`ch22/`](ch22/) | yes |
-| 23 | Memory Lifecycle and State | [`ch23/`](ch23/) | yes |
-| 24 | Freshness: Live Data, Streams and Change in the Corpus | [`ch24/`](ch24/) | yes |
-| 25 | Code and Workspaces as Context | [`ch25/`](ch25/) | yes |
-| 26 | Tools as Context | [`ch26/`](ch26/) | yes |
-| 27 | The User's Turn | [`ch27/`](ch27/) | yes |
-| 28 | Citations and Attribution: Every Sentence Points to Its Page | [`ch28/`](ch28/) | yes |
-| 29 | A Taxonomy of Context Failures | [`ch29/`](ch29/) | yes |
-| 30 | Reproducing the Failures | [`ch30/`](ch30/) | yes |
-| 31 | Assembling the Packet | [`ch31/`](ch31/) | yes |
-| 32 | Budgeting and Selection | [`ch32/`](ch32/) | yes |
-| 33 | Compression | [`ch33/`](ch33/) | yes |
-| 34 | Prompt Caching in Depth: Layout, Invalidation and Cost | [`ch34/`](ch34/) | yes |
-| 35 | The Cost–Quality Frontier | [`ch35/`](ch35/) | yes |
-| 36 | Optimising Context Programmatically | [`ch36/`](ch36/) | yes |
-| 37 | Defensive Context | [`ch37/`](ch37/) | yes |
-| 38 | Context Behind a Model Gateway: Approved Models, Residency and Deprecations | [`ch38/`](ch38/) | yes |
-| 39 | Evaluating Context | [`ch39/`](ch39/) | yes |
-| 40 | The Test Pyramid for the Context Layer | [`ch40/`](ch40/) | yes |
-| 41 | Error Analysis as the Engine | [`ch41/`](ch41/) | yes |
-| 42 | Context Observability | [`ch42/`](ch42/) | yes |
-| 43 | Shadow Mode and Evidence for the Examiner | [`ch43/`](ch43/) | yes |
-| 44 | Governing Knowledge, Embeddings and Memory | [`ch44/`](ch44/) | yes |
-| 45 | Operating the Context Layer for Twelve Months | [`ch45/`](ch45/) | yes |
-| 46 | The Context Layer as a Platform: Serving Many Teams | [`ch46/`](ch46/) | yes |
-| 47 | Context in Multi-Step and Multi-Agent Systems | [`ch47/`](ch47/) | yes |
-| 48 | Patterns and Anti-Patterns | [`ch48/`](ch48/) | yes |
-| 49 | The Context Engineer's Interview, from Both Sides | [`ch49/`](ch49/) | yes |
-| 50 | End-to-End Case Studies | [`ch50/`](ch50/) | yes |
-| 51 | The Last Twenty Percent, and Where This Is Going | [`ch51/`](ch51/) | yes |
-
-## Errata and corrections
-
-Found a bug, a number that doesn't reproduce, or an error in the book? Please open an issue on this repository or email **mahapatra.rajeshranjan@gmail.com**.
-
-## Licence
-
-The code is released under the MIT licence (see `LICENSE`), copyright 2026 Rajesh Ranjan Mahapatra. The book's text and figures are not part of this repository and are not covered by that licence.
+| Chapter | Part | Workspace | Core Lab Directories | Key `contextlab` Modules |
+|---|---|---|---|---|
+| **Ch 01** | Part I | [The Discipline of Context Engineering](chapters/ch01/) | `ch01/`, `ch02/` | `contextlab/ir.py`, `contextlab/compiler/enterprise.py` |
+| **Ch 02** | Part I | [Mathematical Foundations and Information Optimisation](chapters/ch02/) | `contextlab/` | `contextlab/utility.py` |
+| **Ch 03** | Part I | [How Models Process Context](chapters/ch03/) | `ch03/` | `contextlab/adapters.py`, `contextlab/inference_cache.py` |
+| **Ch 04** | Part I | [Context Rot, Long-Context Models and Effective Capacity](chapters/ch04/) | `ch04/`, `ch05/` | `contextlab/benchmarks.py` |
+| **Ch 05** | Part I | [Instruction Engineering and In-Context Learning](chapters/ch05/) | `ch06/`, `ch07/`, `ch08/` | `contextlab/demonstrations.py` |
+| **Ch 06** | Part II | [Enterprise Knowledge Architecture and Data Quality](chapters/ch06/) | `ch09/` | `contextlab/knowledge_quality.py` |
+| **Ch 07** | Part II | [Document Intelligence, Chunking and Multimodal Ingestion](chapters/ch07/) | `ch10/`, `ch11/` | `contextlab/knowledge_quality.py` |
+| **Ch 08** | Part II | [Embeddings, Indexes and Information Retrieval](chapters/ch08/) | `ch12/`, `ch13/`, `ch14/` | `contextlab/retrieval/advanced.py` |
+| **Ch 09** | Part II | [Hybrid, Adaptive and Agentic Retrieval](chapters/ch09/) | `ch18/`, `ch20/` | `contextlab/retrieval/advanced.py` |
+| **Ch 10** | Part II | [Structured Data, Ontologies and Temporal Context Graphs](chapters/ch10/) | `ch15/`, `ch16/`, `ch17/` | `contextlab/temporal.py`, `contextlab/constraints.py` |
+| **Ch 11** | Part III | [Agent Memory Architecture](chapters/ch11/) | `ch21/`, `ch22/` | `contextlab/personalisation.py` |
+| **Ch 12** | Part III | [Memory Lifecycle, Consolidation and Personalisation](chapters/ch12/) | `ch23/` | `contextlab/personalisation.py` |
+| **Ch 13** | Part III | [Human Intent, Conversation and Context Elicitation](chapters/ch13/) | `ch27/` | `contextlab/interaction.py` |
+| **Ch 14** | Part III | [Distributed Context State and Consistency](chapters/ch14/) | `ch24/` | `contextlab/runtime.py` |
+| **Ch 15** | Part III | [Durable Context, Checkpointing and Recovery](chapters/ch15/) | `contextlab/` | `contextlab/runtime.py`, `contextlab/artifacts.py` |
+| **Ch 16** | Part IV | [Context Schemas, Intermediate Representations and Compiler Architecture](chapters/ch16/) | `ch31/` | `contextlab/ir.py`, `contextlab/epistemic.py` |
+| **Ch 17** | Part IV | [Authority, Admission and Formal Context Correctness](chapters/ch17/) | `contextlab/` | `contextlab/constraints.py`, `specs/ContextAdmission.tla` |
+| **Ch 18** | Part IV | [Budgeting, Selection, Ordering and Compression](chapters/ch18/) | `ch32/`, `ch33/`, `ch36/` | `contextlab/utility.py`, `contextlab/compiler/enterprise.py` |
+| **Ch 19** | Part IV | [Model-Specific Rendering and Context Interoperability](chapters/ch19/) | `ch28/` | `contextlab/adapters.py` |
+| **Ch 20** | Part IV | [Context Caching and Inference Infrastructure](chapters/ch20/) | `ch34/` | `contextlab/inference_cache.py` |
+| **Ch 21** | Part V | [Tool Context, MCP and Secure Action Execution](chapters/ch21/) | `ch25/`, `ch26/` | `contextlab/protocols.py`, `contextlab/actions.py` |
+| **Ch 22** | Part V | [Multi-Agent Context, A2A and Agent Harnesses](chapters/ch22/) | `ch47/`, `ch48/` | `contextlab/protocols.py`, `contextlab/runtime.py` |
+| **Ch 23** | Part V | [Multimodal, Real-Time, Multilingual and Web-Native Context](chapters/ch23/) | `ch19/` | `contextlab/retrieval/advanced.py` |
+| **Ch 24** | Part V | [Context Security, Privacy and Governance](chapters/ch24/) | `ch37/`, `ch38/`, `ch44/` | `contextlab/security.py` |
+| **Ch 25** | Part V | [Enterprise Context Platform Architecture and Operations](chapters/ch25/) | `ch45/`, `ch46/` | `contextlab/service.py`, `deploy/Dockerfile` |
+| **Ch 26** | Part VI | [Context Evaluation, Benchmarks and Statistical Inference](chapters/ch26/) | `ch39/`, `ch40/`, `ch43/` | `contextlab/evaluation.py`, `contextlab/benchmarks.py` |
+| **Ch 27** | Part VI | [Failure Diagnosis, Observability and Reliability Engineering](chapters/ch27/) | `ch29/`, `ch30/`, `ch41/`, `ch42/` | `contextlab/observability.py`, `contextlab/resilience.py` |
+| **Ch 28** | Part VI | [Context Economics, Architecture Selection and Migration](chapters/ch28/) | `ch35/` | `contextlab/economics.py` |
+| **Ch 29** | Part VI | [Emerging Research and Advanced Context Systems](chapters/ch29/) | `ch51/` | `contextlab/benchmarks.py` |
+| **Ch 30** | Part VI | [The Enterprise contextlab Mastery Capstone](chapters/ch30/) | `ch50/` | `capstone/mastery_capstone.py`, `contextlab/tests/test_enterprise_platform.py` |
