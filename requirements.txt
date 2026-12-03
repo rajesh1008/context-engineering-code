@@ -20,3 +20,4 @@ tiktoken>=0.7            # ch31 real o200k_base token counts (downloads the enco
 #   rapidocr-onnxruntime>=1.2    ch10/ocr_all.py (re-running OCR; the OCR cache is shipped)
 #   dspy==3.4.1                  ch36/dspy_module36.py and its one optional test
 #   matplotlib>=3.8              figure scripts (not part of this repository)
+hypothesis>=6.100         # property-based and metamorphic context invariant tests

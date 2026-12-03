@@ -19,8 +19,28 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "corpus")
 W, H = 612, 792
 TARGET_PAGES = 300
-FONT = "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf"
-FONT_B = "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"
+def _find_font(candidates):
+    for c in candidates:
+        if os.path.exists(c):
+            return c
+    import matplotlib
+    base = os.path.join(os.path.dirname(matplotlib.__file__), "mpl-data", "fonts", "ttf")
+    for name in ("DejaVuSans.ttf", "DejaVuSans-Bold.ttf"):
+        p = os.path.join(base, name)
+        if os.path.exists(p):
+            return p
+    return candidates[0]
+
+FONT = _find_font([
+    "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
+    "/System/Library/Fonts/Supplemental/Arial.ttf",
+    "/System/Library/Fonts/Helvetica.ttc",
+])
+FONT_B = _find_font([
+    "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
+    "/System/Library/Fonts/Supplemental/Arial Bold.ttf",
+    "/System/Library/Fonts/Helvetica.ttc",
+])
 
 
 def slug(s: str) -> str:
