@@ -19,7 +19,7 @@ from contextlab.retrieval.index import InvertedIndex, top
 from corpus17 import GOLD_EDGES, control, multi_hop, sim_extract, spans
 
 OUT = os.path.join(HERE, "out")
-CH16_FULL_WRONG = 16          # ASSUMED Chapter 16 close on the full mix [VERIFY against ch15.md/ch16.md]
+CH16_FULL_WRONG = 16          # Chapter 16 close on the full mix: 16 of 1,000 wrong (Ch15 ladder 1.6%, unchanged in Ch16)
 GOV = ("form", "endorsement", "bulletin")
 
 

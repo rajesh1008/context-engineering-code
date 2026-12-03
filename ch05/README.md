@@ -31,3 +31,8 @@
 | `test_ch05.py` | `python -m pytest 04-code/ch05 -q` |
 
 Needs Python 3.11+ and nothing outside the standard library and `contextlab`.
+
+## Executed real-model run (C070R009)
+
+`real_model_cache.py` measures a provider prompt cache on the stuffed corpus; the recorded run is in
+`runs/` (see `runs/README.md`). Tests: `test_ch05_r009_cache.py`.

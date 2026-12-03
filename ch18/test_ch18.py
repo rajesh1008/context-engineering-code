@@ -43,3 +43,15 @@ def test_router():
     assert route({"perils": 1, "onward_refs": 0}).name == "fixed"
     assert route({"perils": 2, "onward_refs": 0}).name == "agentic"
     assert route({"perils": 1, "onward_refs": 1, "untrusted_edge": True}).name == "agentic"
+
+
+def test_checks_reproduce_glossary_and_latency_figures(tmp_path):
+    """ch18/checks.py prints the derived figures Sections 18.2, 18.4 and 18.8 state."""
+    import checks
+    checks.main(out_dir=str(tmp_path))
+    text = (tmp_path / "checks.txt").read_text()
+    assert "bulletin 108, endorsement 989" in text
+    assert "bulletin 190, endorsement 896" in text
+    assert "without the 'wbu' entry: 0.554" in text
+    assert "concurrent lookups within a round: p50 10.55s p95 13.60s" in text
+    assert "H1000-025 state IA" in text

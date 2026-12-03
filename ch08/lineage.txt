@@ -1,0 +1,45 @@
+A. The decision log (constructed history, sim-large)
+  decisions logged: 500; compiled with r0.9: 386; with r1.0: 114
+  rule fingerprints that differ between r0.9 and r1.0: R11 f5bad4e2778e -> 7db26878261c
+  exception EXC-R11-01 to R11: approved by Tom Brennan (rule owner) 2025-12-08 17:00, scope DET-0326, expires 2026-01-15 09:00
+  chain head 229f50aa0180; verify: intact
+
+B. R11 changes in r1.0: which past decisions does that touch?
+  by topic search (every deer-swerve decision): 29
+  by lineage (decisions compiled with R11 f5bad4e2778e): 21
+  of those, the new rule selects a different document: 4
+  decision   claim      state  loss        rule selected  r1.0 selects    cited           exception    reopen
+  DEC-0252   DET-0252   WI     2025-01-11  PAP            WI-OCI-2024-11  PAP             -            yes
+  DEC-0030   DET-0030   WI     2025-11-17  PAP            WI-OCI-2024-11  PAP             -            yes
+  DEC-0326   DET-0326   WI     2025-12-06  PAP            WI-OCI-2024-11  WI-OCI-2024-11  EXC-R11-01   no
+  DEC-0393   DET-0393   WI     2025-12-28  PAP            WI-OCI-2024-11  WI-OCI-2024-11  -            no
+  reopen: DET-0252, DET-0030 (2 of 29 deer-swerve decisions)
+  compiled with r1.0 and bulletin-governed: DET-0415 (cited WI-OCI-2024-11; not in the lineage query)
+
+C. Explaining two decisions from the log
+  DEC-0030 DET-0030 decided 2025-11-20 10:00, approved by adjuster sign-off
+    packet 36b0d634a7c3; inputs 3
+    rule R11 (f5bad4e2778e) selected PAP
+    cited PAP
+  DEC-0326 DET-0326 decided 2025-12-09 10:00, approved by adjuster sign-off
+    packet 2215cab46fa8; inputs 3
+    rule R11 (f5bad4e2778e) selected PAP
+    exception EXC-R11-01 to R11, approved by Tom Brennan (rule owner) 2025-12-08: selects WI-OCI-2024-11
+    cited WI-OCI-2024-11
+
+D. Before a release: exposure of the proposed r1.1 R6 (blocked by the gate)
+  logged R6 decisions: 24; whose rule selection r1.1 would change: 5
+    DET-0074 loss 2025-04-30: WI-OCI-2025-03 -> WI-OCI-2023-07 (cited WI-OCI-2025-03)
+    DET-0307 loss 2025-07-11: WI-OCI-2025-03 -> WI-OCI-2023-07 (cited WI-OCI-2025-03)
+    DET-0194 loss 2025-11-03: WI-OCI-2025-03 -> WI-OCI-2023-07 (cited WI-OCI-2025-03)
+    DET-0156 loss 2026-02-07: WI-OCI-2025-03 -> WI-OCI-2023-07 (cited WI-OCI-2025-03)
+    DET-0172 loss 2026-09-06: WI-OCI-2025-03 -> WI-OCI-2023-07 (cited WI-OCI-2025-03)
+
+E. Exceptions the log refuses or flags
+  CompileError: EXC-R11-02: exception to R11 has no approver; refusing
+  CompileError: DEC-X1: cites exception EXC-R11-09, which has no approved record; refusing
+  W-EXCEPTION-EXPIRED  DEC-X2: decided 2026-04-07 10:00 under EXC-R11-01, which expired 2026-01-15 09:00
+  W-EXCEPTION-SCOPE    DEC-X2: DET-0415 is outside the scope of EXC-R11-01
+
+F. An edited record breaks the chain
+  DEC-0030 cited changed to WI-OCI-2024-11 after the fact: first mismatch at record 365 of 500 (DEC-0030 is record 365)

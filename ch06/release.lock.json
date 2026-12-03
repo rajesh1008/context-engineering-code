@@ -1,0 +1,6 @@
+{
+  "instructions": {"version": "v2.2", "fingerprint": "6bc1f97b940b"},
+  "rulebook": {"version": "r1.0", "fingerprint": "82bf00cd677a"},
+  "thresholds": {"eval_points": 1.0, "holdout_points": 2.0, "alpha": 0.05},
+  "models": ["sim-large", "sim-small"]
+}

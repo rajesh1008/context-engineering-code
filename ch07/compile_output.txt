@@ -1,0 +1,10 @@
+Compiler: lower -> check_types -> lint_examples -> resolve_precedence -> render
+  v2.2        -> v2.2                 fingerprint 6bc1f97b940b (source 6bc1f97b940b); passes 4; manifest 10f81d1155bb
+  v3.0        -> v3.0+resolved        fingerprint 6bc1f97b940b (source a84d0f106ca6); passes 4; manifest 1f97d9f41824
+    warning W-WITHHELD       rule precedence (tier 0) beats skill:roof (tier 1): served skill:roof from v2.2 for topics roof_matching, roof_settlement, hail_cosmetic, wind_hail, ice_dam; owner must rewrite it
+  v3.0-water  -> v3.0-water+resolved  fingerprint 6bc1f97b940b (source 8ea887fc31b0); passes 4; manifest b21caaf03487
+    warning W-WITHHELD       rule quote_only (tier 0) beats skill:water (tier 1): served skill:water from v2.2 for topics water_backup, frozen_pipes, flood, mold; owner must rewrite it
+  v3.2        -> v3.2                 fingerprint 40a0ad22ae1b (source 40a0ad22ae1b); passes 4; manifest feed5d254f9f
+  v2.2 fingerprint by Instructions.fingerprint(): 6bc1f97b940b
+  v2.1 blocked: E-EXAMPLE-CITES example C: cites HO-3, but WI-OCI-2025-03 governs DET-0307
+  v3.3-test refused: E-SAME-TIER skill:roof (prefers bulletin) and skill:roof-uw (prefers form) clash on roof_matching, roof_settlement at tier 1; tier cannot decide, refusing

@@ -22,6 +22,8 @@ from dataclasses import dataclass, field, replace
 from datetime import date
 from pathlib import Path
 
+from contextlab.errors import ContextOverflow
+
 HERE = Path(__file__).resolve().parent
 
 # ---------------------------------------------------------------- tokens
@@ -470,7 +472,7 @@ class Pipeline:
     def run(self, d: Determination) -> Trace:
         r = self.packet(d)
         if r.tokens > self.model.window:
-            raise ValueError(f"prompt {r.tokens:,} tokens exceeds {self.model.name} window {self.model.window:,}")
+            raise ContextOverflow(r.tokens, self.model.window, self.model.name)
         return Trace(d, self.model, r, self.model.answer(d, r))
 
 

@@ -15,18 +15,46 @@ TOOLS = {"fetch_form", "search_bulletins", "read_claim_file"}
 SKILL = """# Homeowners claims skill (v3.1, written 2023-11)
 Treat HO-3 (2022-01) as the current homeowners form. If the packet lacks it,
 call `fetch_form_v1` with its identifier. Water backup: cite HO 04 95 (2024-06)."""
-def instruction_drift(text, registry=REGISTRY, tools=TOOLS, today=date(2026, 11, 1)):
+FORM_REF = r"(HO-3|HO \d\d \d\d) \((\d{4}-\d\d)\)"   # form (edition) as written in Lakeshore files
+TOOL_REF = r"`([a-z_0-9]+)`"                          # backticked tool or code identifiers
+
+
+def successor(form, ended, registry=REGISTRY):
+    """Earliest registered edition of `form` that starts after `ended`, or None."""
+    later = sorted((w[0], e) for (f, e), w in registry.items() if f == form and w[0] > ended)
+    return later[0][1] if later else None
+
+
+def instruction_drift(text, registry=REGISTRY, tools=TOOLS, today=date(2026, 11, 1),
+                      form_ref=FORM_REF, tool_ref=TOOL_REF):
+    """One finding per reference: ok, STALE, NOT YET IN FORCE or BROKEN.
+
+    A superseded edition names its successor when the registry has one and says
+    so explicitly when it does not. Only the patterns given are recognised; this
+    is a reference check, not a semantic audit of the file.
+    """
     out = []
-    for form, ed in re.findall(r"(HO-3|HO \d\d \d\d) \((\d{4}-\d\d)\)", text):
+    for form, ed in re.findall(form_ref, text):
         win = registry.get((form, ed))
-        if win is None: out.append(f"{form} ({ed}): not in registry -> BROKEN")
-        elif win[1] and win[1] < today:
-            new = [e for (f, e), w in registry.items() if f == form and w[0] > win[1]]
-            out.append(f"{form} ({ed}): superseded by {form} ({new[0]}) on {registry[(form, new[0])][0]} -> STALE")
-        else: out.append(f"{form} ({ed}): in force -> ok")
-    for ident in re.findall(r"`([a-z_0-9]+)`", text):
+        if win is None:
+            out.append(f"{form} ({ed}): not in registry -> BROKEN")
+            continue
+        start, end = win
+        if start > today:
+            out.append(f"{form} ({ed}): not in force until {start} -> NOT YET IN FORCE")
+        elif end is not None and end < today:
+            new = successor(form, end, registry)
+            if new is None:
+                out.append(f"{form} ({ed}): ended {end}, no registered successor -> STALE")
+            else:
+                out.append(f"{form} ({ed}): superseded by {form} ({new}) on {registry[(form, new)][0]} -> STALE")
+        else:
+            out.append(f"{form} ({ed}): in force -> ok")
+    for ident in re.findall(tool_ref, text):
         out.append(f"`{ident}`: " + ("tool exists -> ok" if ident in tools else "no such tool -> BROKEN"))
     return out
+
+
 def probe(skill_current, precedence_rule, hierarchy=0.90, n=20):
     """List of editions cited, one per probe. A stale file pulls the stand-in to
     HO-3 (2022-01) with probability `hierarchy`; a precedence sentence ("the

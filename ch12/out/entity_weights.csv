@@ -1,0 +1,14 @@
+field,level,m_em,m_labels,u_em,u_labels,weight_bits
+name,agree,0.9792,0.9597,0.0243,0.028,5.33
+name,partial,0.0202,0.0403,0.5427,0.5376,-4.75
+name,disagree,0.0006,0,0.4329,0.4344,-9.41
+phone,agree,0.9405,0.9377,0.0005,0,10.86
+phone,partial,0.0568,0.0623,0.0023,0,4.62
+phone,disagree,0.0027,0,0.9972,1.0,-8.55
+postcode,agree,0.9978,1.0,0.0409,0.0403,4.61
+postcode,disagree,0.0022,0,0.9591,0.9597,-8.78
+licence,agree,0.9948,1.0,0.0013,0,9.61
+licence,disagree,0.0052,0,0.9987,1.0,-7.58
+street,agree,0.9942,1.0,0.0008,0,10.33
+street,partial,0.0028,0,0.1477,0.1473,-5.73
+street,disagree,0.003,0,0.8515,0.8527,-8.14

@@ -1,0 +1,40 @@
+$ python ch06/ci_gate.py --candidate v2.2
+### Context release gate: v2.2 (6bc1f97b940b) vs v2.2 (6bc1f97b940b): **PASS**
+
+| model | set | n | base | cand | newly wrong | newly right | rise (pts) | limit | exact p | Holm | gate |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| sim-large | eval | 200 | 7 | 7 | 0 | 0 | +0.0 | 1.0 | 1.0000 | - | pass |
+| sim-large | hold-out | 66 | 0 | 0 | 0 | 0 | +0.0 | 2.0 | 1.0000 | - | pass |
+| sim-small | eval | 200 | 9 | 9 | 0 | 0 | +0.0 | 1.0 | 1.0000 | - | pass |
+| sim-small | hold-out | 66 | 2 | 2 | 0 | 0 | +0.0 | 2.0 | 1.0000 | - | pass |
+exit 0
+
+$ python ch06/ci_gate.py --candidate v2.3b
+### Context release gate: v2.3b (b47acbb7b427) vs v2.2 (6bc1f97b940b): **PASS**
+
+| model | set | n | base | cand | newly wrong | newly right | rise (pts) | limit | exact p | Holm | gate |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| sim-large | eval | 200 | 7 | 7 | 0 | 0 | +0.0 | 1.0 | 1.0000 | - | pass |
+| sim-large | hold-out | 66 | 0 | 0 | 0 | 0 | +0.0 | 2.0 | 1.0000 | - | pass |
+| sim-small | eval | 200 | 9 | 9 | 0 | 0 | +0.0 | 1.0 | 1.0000 | - | pass |
+| sim-small | hold-out | 66 | 2 | 2 | 0 | 0 | +0.0 | 2.0 | 1.0000 | - | pass |
+exit 0
+
+$ python ch06/ci_gate.py --candidate v2.3
+### Context release gate: v2.3 (91a37cb95c66) vs v2.2 (6bc1f97b940b): **BLOCK**
+
+Stage **behave** failed: wrong-clause rate rose above the locked threshold in 4 of 4 comparisons
+
+| model | set | n | base | cand | newly wrong | newly right | rise (pts) | limit | exact p | Holm | gate |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| sim-large | eval | 200 | 7 | 13 | 6 | 0 | +3.0 | 1.0 | 0.0312 | reject | BLOCK |
+| sim-large | hold-out | 66 | 0 | 8 | 8 | 0 | +12.1 | 2.0 | 0.0078 | reject | BLOCK |
+| sim-small | eval | 200 | 9 | 16 | 7 | 0 | +3.5 | 1.0 | 0.0156 | reject | BLOCK |
+| sim-small | hold-out | 66 | 2 | 12 | 10 | 0 | +15.2 | 2.0 | 0.0020 | reject | BLOCK |
+exit 1
+
+$ python ch06/ci_gate.py --candidate v2.1
+### Context release gate: v2.1 (334aee811204) vs v2.2 (6bc1f97b940b): **BLOCK**
+
+Stage **compile** failed: E-EXAMPLE-CITES example C: cites HO-3, but WI-OCI-2025-03 governs DET-0307
+exit 2

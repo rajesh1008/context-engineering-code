@@ -1,0 +1,67 @@
+# The context release gate (Chapter 6; Rulebook stage from Chapter 8).
+# Runs offline against the chapters' stand-in models: no API key, no secrets, read-only token.
+name: context-release-gate
+
+on:
+  pull_request:
+    paths:
+      - "contextlab/instructions.py"
+      - "contextlab/rulebook.py"
+      - "contextlab/compiler/**"
+      - "ch06/**"
+      - "ch08/**"
+  workflow_dispatch:
+    inputs:
+      candidate:
+        description: "Instruction version to gate (e.g. v2.3b)"
+        required: true
+        default: "v2.2"
+      rulebook:
+        description: "Rulebook version to gate (e.g. r1.1)"
+        required: true
+        default: "r1.0"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: context-gate-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  CANDIDATE: ${{ inputs.candidate || vars.CANDIDATE_INSTRUCTIONS || 'v2.2' }}
+  RULEBOOK: ${{ inputs.rulebook || vars.CANDIDATE_RULEBOOK || 'r1.0' }}
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q ch06 ch07 ch08 contextlab/tests
+
+  gate:
+    needs: tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Instruction gate (lock, compile, behaviour)
+        run: python ch06/ci_gate.py --candidate "$CANDIDATE" --report gate-report.json --summary "$GITHUB_STEP_SUMMARY"
+      - name: Rulebook gate (documents, evaluation, probes)
+        run: python ch08/ci_rulebook.py --candidate "$RULEBOOK" --summary "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gate-report
+          path: gate-report.json

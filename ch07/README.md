@@ -36,3 +36,11 @@ Files: `standin.py` (world, models, pipeline), `common.py` (helpers `MODELS`, `c
 `adh`), `lab.py`, `explore.py` (Listings 7.11, 7.14 and 7.15 verbatim), `calibrate.py`,
 `test_ch07.py`, `output.txt`. Shared: `../contextlab/instructions.py` (versions v1.0-v3.2,
 `clashes`, `lint`, `adherence_probes`).
+
+## contextlab.compiler (C070R009)
+
+`compile_demo.py` runs `contextlab.compiler` (lower, check_types, lint_examples, resolve_precedence,
+render) on the Chapter 7 versions and writes `compile_output.txt` (Listing 7.19). The compiler
+reproduces `explore.resolve()` (Listing 7.11) fingerprint for fingerprint, blocks v2.1 on the
+example lint, and refuses a same-tier skill clash. Tests: `test_ch07_compiler.py` and
+`contextlab/tests/test_compiler.py`.

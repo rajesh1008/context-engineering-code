@@ -1,0 +1,55 @@
+A. The constructed register (simulation)
+  businesses 83 (including 3 that share a trading name with another business in a different town)
+  records 444: docstore 251, policy-admin 83, scanned 110
+  distinct names as written 292; after normalisation 139; true businesses 83
+
+B. Blocking (Soundex of the first name word, postcode, last four phone digits)
+  all pairs 98,346; candidate pairs 4,246 (4.3%)
+  true pairs 1087; inside the blocks 1067 (pair completeness 0.982)
+
+C. Fellegi-Sunter weights, m and u fitted by EM without labels (65 iterations; prior p 0.249)
+  field     level      m(EM)  m(labels)  u(EM)  u(labels)  weight (bits)
+  name      agree       0.979     0.960   0.024     0.028      +5.33
+  name      partial     0.020     0.040   0.543     0.538      -4.75
+  name      disagree    0.001     0.000   0.433     0.434      -9.41
+  phone     agree       0.941     0.938   0.001     0.000     +10.86
+  phone     partial     0.057     0.062   0.002     0.000      +4.62
+  phone     disagree    0.003     0.000   0.997     1.000      -8.55
+  postcode  agree       0.998     1.000   0.041     0.040      +4.61
+  postcode  disagree    0.002     0.000   0.959     0.960      -8.78
+  licence   agree       0.995     1.000   0.001     0.000      +9.61
+  licence   disagree    0.005     0.000   0.999     1.000      -7.58
+  street    agree       0.994     1.000   0.001     0.000     +10.33
+  street    partial     0.003     0.000   0.148     0.147      -5.73
+  street    disagree    0.003     0.000   0.852     0.853      -8.14
+
+D. Decisions on candidate pairs (match if posterior >= 0.95: weight >= 5.84; non-match if <= 0.05: weight < -2.65)
+  match        817 pairs, truly the same business  817 (100.0%)
+  review       256 pairs, truly the same business  228 (89.1%)
+  non-match   3173 pairs, truly the same business   22 (0.7%)
+  true pairs classed non-match: 69 if a one-digit phone difference counts as disagreement; 22 with the partial level
+
+E. Clusters (union-find over matches)
+  transitive closure         clusters 131  pair precision 1.000  recall 0.788  F1 0.882
+  with licence cannot-link   clusters 131  pair precision 1.000  recall 0.788  F1 0.882
+  merges refused because two licence numbers would share a cluster: 0
+  pairs left for a person to review: 256
+  after review, if every reviewed pair is judged correctly (an upper bound): clusters 90  pair precision 1.000  recall 0.967  F1 0.983
+  true pairs classed non-match: 22; commonest pattern (name, phone, postcode, licence, street) partial/missing/missing/missing/missing on 22
+
+F. Retrieval: every estimate or invoice from the business on a vendor-table row (mean over businesses)
+  exact name         recall 0.350  precision 0.964
+  normalised name    recall 0.849  precision 0.964
+  resolved identity  recall 0.876  precision 1.000
+  resolved after review recall 0.981  precision 1.000
+
+G. Canonical identities with a merge/split history
+  2026-04-14 merge  ENT-0125 into ENT-0003 (Wolf River Exteriors Co., Madison and Duluth): conflicting licences ['LIC-524268'] and ['LIC-713206']; merge refused
+  2026-04-14 merge  ENT-0125 into ENT-0003 with an override, logged in the event
+    event 132: operator merge: same trading name; OVERRIDE: licence on file assumed out of date (absorbs ENT-0125)
+  2026-06-02 split  5 records from ENT-0003 into ENT-0132
+  resolve(R0426, as of 2026-03-15) = ENT-0125
+  resolve(R0426, as of 2026-05-20) = ENT-0003
+  resolve(R0426, as of 2026-06-10) = ENT-0132
+  events logged 133; history of ENT-0003: 3 create 2026-03-01 by pipeline; 132 merge 2026-04-14 by intake supervisor; 133 split 2026-06-02 by SIU analyst
+  refused: merge needs an approver

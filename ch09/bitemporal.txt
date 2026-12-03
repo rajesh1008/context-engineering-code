@@ -1,0 +1,30 @@
+A. IA-R-04, loss 2026-02-07, decided 2026-02-10 12:00: two replays
+  question                                   known at           governing                 packet
+  what the adjuster saw (as of the decision) 2026-02-10 12:00   IA-ID-2025-11 (2025-11)   5cb11bb87a27
+  what the store holds now, same loss        2026-10-30 09:00   IA-ID-2026-02 (2026-02)   ca975a75c941
+  packet fingerprint written to the decision log at the decision: 5cb11bb87a27
+  diagnostics, known now:
+    I-ROW-CLOSED         IA-ID-2025-11 (2025-11): row closed in the store at 2026-02-20 09:00
+    W-NOT-IN-FORCE       IA-ID-2025-11 (2025-11): in force 2025-12-01 to 2026-02-01, not on 2026-02-07
+    W-VERSION-ORIGIN     LM 112 (2026-03): version came from file-mtime, document required; withheld and quarantined
+
+B. The reopen list: determinations whose governing document differs between
+   what was known at the decision and what is known now (same date of loss)
+  determination  loss        decided            then                      now                       reopen
+  IA-R-01        2025-11-25  2025-11-28 10:00   HO-3 (2024-06)            HO-3 (2024-06)            no
+  IA-R-02        2026-01-20  2026-01-25 10:00   IA-ID-2025-11 (2025-11)   IA-ID-2025-11 (2025-11)   no
+  IA-R-03        2026-02-03  2026-02-05 10:00   IA-ID-2025-11 (2025-11)   IA-ID-2026-02 (2026-02)   yes
+  IA-R-04        2026-02-07  2026-02-10 12:00   IA-ID-2025-11 (2025-11)   IA-ID-2026-02 (2026-02)   yes
+  IA-R-05        2026-02-15  2026-02-18 15:00   IA-ID-2025-11 (2025-11)   IA-ID-2026-02 (2026-02)   yes
+  IA-R-06        2026-02-12  2026-02-24 11:00   IA-ID-2026-02 (2026-02)   IA-ID-2026-02 (2026-02)   no
+  3 of 6 determinations to reopen
+
+C. The same history in a valid-time-only table (the correction overwrites the row)
+  reconstruction of IA-R-04 at its decision time: governing IA-ID-2026-02 (2026-02), packet ca975a75c941
+  logged packet 5cb11bb87a27: MISMATCH; the table credits the adjuster with a bulletin published ten days after the decision
+
+D. Processing time posing as valid time: LM 112, version from the file's modification time
+  W-VERSION-ORIGIN     LM 112 (2026-03): version came from file-mtime, document required; withheld and quarantined
+
+E. A store that contradicts itself is refused, not resolved
+  CompileError: E-AMBIGUOUS-ROW: IA-ID-2025-11: two rows held at 2026-02-10 12:00 and in force on 2026-02-07 (evidence:IA-ID-2025-11(2025-11)@2025-11-20T09:00, evidence:IA-ID-2025-11(2025-11b)@2025-12-01T09:00); refusing

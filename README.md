@@ -15,6 +15,14 @@ All examples follow **Lakeshore Mutual**, a fictional regional property insurer.
 
 The labs do not call hosted models. Wherever the book needs a model (a reader, planner, embedder, reranker, judge or attacker), the lab uses a **deterministic stand-in**: a small, seeded, rule-based model whose behaviour is calibrated to the effects the chapter describes. That keeps every number in the book reproducible on a laptop, free and offline. The chapters say plainly which parts are real (parsers, indexes, token counts, databases, timings) and which are stand-ins. A few optional side scripts run real open models (for example `ch12/real_models.py`) and need extra packages and downloads.
 
+### Real-model empirical track
+
+`contextlab.empirical` runs the same experiments against real hosted or locally
+served models (OpenAI-compatible endpoints, including vLLM, SGLang, llama.cpp
+server and Ollama, and the Anthropic Messages API) and records every call with
+the provider's own token counts. It is tested offline; no real-model results are
+shipped. Start with `ch04/README.md`.
+
 ## Requirements
 
 - Python 3.11 or newer (tested on Python 3.13).

@@ -67,3 +67,17 @@ def test_dynamic_dispatch_leaves_no_static_edge():
     root = pathlib.Path(__file__).parent
     idx = CM.SymbolIndex.build(root, include=["fixtures"])
     assert idx.callers("fixtures.sellerdesk.handle_refund") == []
+
+
+def test_checks_reproduce_opening_task_grep_failures_and_map_boundary(tmp_path):
+    """ch25/checks.py prints the derived figures Sections 25.1 and 25.2 state."""
+    import checks
+    checks.main(out_dir=str(tmp_path))
+    text = (tmp_path / "checks.txt").read_text()
+    assert "vector chunks          lines 3/9  definition missing  tokens 2,968" in text
+    assert "grep and read          lines 9/9  definition in  tokens 2,177" in text
+    assert "symbol index + graph   lines 9/9  definition in  tokens 1,964" in text
+    assert "grep and read fails on 43 of 166; name matches > 3x the reference lines in 34; median matching lines among failures 55" in text
+    assert "median files touched per change task 3" in text
+    assert "at 1,000 tokens lists contextlab/tools.py: False" in text
+    assert "at 1,200 tokens lists contextlab/tools.py: True" in text

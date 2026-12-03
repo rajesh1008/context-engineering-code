@@ -162,7 +162,7 @@ res_p = sum(ver) / len(ver)
 res_r = sum(1 for v, g in shown if v and g) / len(shown)
 wrong_unflagged = sum(1 for v, g in shown if v and not g)
 print(f"page format, checked at page level   precision {before['meas_p']:.1%}  recall {before['meas_r']:.1%}")
-print(f"page format, gold at span level      precision {before['gold_p']:.1%}  recall {before['gold_r']:.1%}")
+print(f"page format, gold at page level      precision {before['gold_p']:.1%}  recall {before['gold_r']:.1%}")
 print(f"handle format, gold                  precision {gold_after['gold_p']:.1%}  recall {gold_after['gold_r']:.1%}")
 print(f"handle format, checked (v{VERSION})       precision {after['meas_p']:.1%}  recall {after['meas_r']:.1%}")
 print(f"after v{VERSION}, what the adjuster sees as verified: precision {res_p:.1%} "

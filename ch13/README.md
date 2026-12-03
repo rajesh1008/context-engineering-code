@@ -15,6 +15,13 @@ lost/gained counts then move from build to build, while the tuned IVF-PQ and `sp
 The frozen build used for the book is distributed separately as `ch13-frozen-pq.zip` and `ch13-frozen-hnsw.zip`
 (unzip both into `ch13/out/`); without it your first run freezes a build of its own.
 
-Latency is wall-clock and depends on the machine. The chapter's Table 13.1 latency columns are the
-median of three `latency.py` runs on the book's machine; figure 13.2 plots those values of record
-(`03-figures/src/ch13/latency_of_record.csv`).
+Latency is wall-clock and depends on the machine. The chapter's Table 13.1 latency columns, the
+latencies quoted in the text and the right panel of figure 13.2 are the medians of three `latency.py`
+runs committed in `out/latency.csv` (runs listed in `out/latency.txt`). Quality numbers do not depend
+on the machine: a rerun of `lab.py` from the frozen build on another machine (1 December 2026)
+reproduced every recall, hit, lost/gained, leakage, selectivity, lifecycle and scoreboard count in
+`out/output.txt`; only the latencies moved.
+
+Frozen build archives (SHA-256): `ch13-frozen-pq.zip`
+979de4b6f9e72c86d480a5a92fade21a3ffe51719bbbde597ca838883009a986, `ch13-frozen-hnsw.zip`
+45c46bc185ff03be8d00a020a715e3549bec20b74eb6cc894d5ab59541f8d669.

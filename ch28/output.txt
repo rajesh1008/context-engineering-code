@@ -36,7 +36,7 @@ at 0.6: unsupported sentences the verifier passes {}; supported it flags {'none'
 
 == 4. First measurement: Lakeshore as it ran (page format) and with v6.4 (handles)
 page format, checked at page level   precision 92.3%  recall 89.4%
-page format, gold at span level      precision 95.2%  recall 92.9%
+page format, gold at page level      precision 95.2%  recall 92.9%
 handle format, gold                  precision 92.2%  recall 89.4%
 handle format, checked (v6.4)       precision 95.0%  recall 93.4%
 after v6.4, what the adjuster sees as verified: precision 100.0% (0 wrong of 1265), recall 93.4% of 1354 claim sentences

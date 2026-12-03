@@ -49,3 +49,14 @@ def test_feed_is_reconciled_against_the_log():
     n, bad, _, case = lab.feed_check()
     assert n == 160 and case["wrong_before"] is True
     assert all(a != b for a, b in bad)
+
+
+def test_bulletin_lead_times_match_section_24_and_figure_24_5():
+    """Figure 24.5 and the Q&A: 13 of 17 bulletins arrive at least three days before
+    they take effect, three take effect the day they arrive, one is five days retroactive."""
+    leads = sorted((b.effective_from - b.committed.date()).days for b in L.bulletins())
+    assert len(leads) == 17
+    future = [d for d in leads if d > 0]
+    assert len(future) == 13 and min(future) >= 3
+    assert leads.count(0) == 3
+    assert [d for d in leads if d < 0] == [-5]

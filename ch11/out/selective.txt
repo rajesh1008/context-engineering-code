@@ -1,0 +1,22 @@
+A. Ranking, calibration and selective risk (critical fields, 300 lab documents; simulation)
+signal                    fields  wrong  AUROC  Brier    ECE   AURC   risk@95%  risk@90%  risk@80%
+vision verbalised          1058     17  0.661  0.0175  0.038  0.0121     1.39%    1.15%    0.94%
+vision_ocr first-token     1058     19  0.912  0.0156  0.048  0.0034     0.60%    0.31%    0.35%
+composite gate score       1064     24  0.988  0.0295  0.108  0.0005     0.20%    0.00%    0.00%
+
+B. Composite score on the even-numbered documents: raw, and isotonic-calibrated on the odd-numbered
+  test fields 539, wrong 12
+  raw         ECE 0.117  Brier 0.0358  AUROC 0.985
+  calibrated  ECE 0.010  Brier 0.0136  AUROC 0.986  (isotonic is monotone: the ranking is kept up to ties)
+  reliability, raw score (bins with at least 5 fields):
+    bin    mean stated  observed right  fields
+    0.1       0.162          0.222         9
+    0.2       0.221          1.000        15
+    0.6       0.667          0.944        18
+    0.7       0.756          1.000        15
+    0.8       0.865          1.000       166
+    0.9       0.943          1.000       312
+
+C. The gate's field threshold (0.67) as an operating point on the composite curve (all 300 documents)
+  fields at or above 0.67: 1001 of 1064 (coverage 94.1%); wrong among them 1 (selective risk 0.10%, 95% Wilson 0.02% to 0.56%)
+  wrong fields below 0.67, sent to a person: 23 of 24

@@ -1,0 +1,6 @@
+walk, 2 hops from clause:mould: 0.160 ms (mean of 2000)
+hybrid answer, retrieval included: 0.425 ms (mean over the hard set x 20)
+walk depths: LM-HO 2311=1, HO 04 95=2
+live LM-HO 2311 / HO 04 95 edges on 2023-07-29: LIMIT_IN_ADDITION (LM-HO 2311@2022-01#mould)
+live LM-HO 2311 / HO 04 95 edges on 2025-07-29: LIMIT_IN_ADDITION (LM-HO 2311@2022-01#mould), LIMIT_WITHIN (LM-HO 2311@2025-01#mould)
+threshold 0.6 instead of 0.7 changes: FVB-HO 01 REPLACES HO 04 95: quarantined -> published

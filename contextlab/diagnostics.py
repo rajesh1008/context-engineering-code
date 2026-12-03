@@ -3,18 +3,103 @@
 `rot_curve` and `knee` are the functions printed as Listings 4.5 to 4.7. They are
 duck-typed: any pipeline with `with_config(pad_fn=...)` and `run(det)` works, where
 `run` returns a trace with `.answer.cited_span_id`, `.det.gold_span_id` and
-`.rendered.tokens`, and raises ValueError when the prompt exceeds the window.
+`.rendered.tokens`, and raises contextlab.errors.ContextOverflow (a ValueError
+subclass) when the prompt exceeds the window. Other exceptions propagate.
 The four packet checks (clash, confusion, distraction, rot) count findings over
 traces; they are deliberately simple so their blind spots can be shown.
 """
 from __future__ import annotations
 
 import logging
+import math
+from dataclasses import dataclass
 from itertools import cycle
 from typing import Callable
 
+from contextlab.errors import ContextOverflow
+
 log = logging.getLogger("contextlab.diagnostics")
 Pipeline = Determination = Span = object      # duck types; see the module docstring
+
+
+@dataclass(frozen=True)
+class RotPoint:
+    """One measured point of a rot curve.
+
+    Every count has the same denominator, `attempts`. Token means are measured
+    serialised prompt lengths: rendered tokens for completed calls and the
+    refused length for overflows. The padding target is only the x-axis label.
+    """
+    target: int
+    attempts: int
+    completed: int
+    overflowed: int
+    wrong_completed: int
+    completed_tokens: int
+    overflow_tokens: int
+
+    @property
+    def wrong_rate(self) -> float:
+        """End-to-end failure rate: wrong citations plus refused calls."""
+        return (self.wrong_completed + self.overflowed) / self.attempts
+
+    @property
+    def overflow_rate(self) -> float:
+        return self.overflowed / self.attempts
+
+    @property
+    def conditional_wrong_rate(self) -> float | None:
+        """Wrong-citation rate among calls the model actually answered."""
+        return self.wrong_completed / self.completed if self.completed else None
+
+    @property
+    def mean_prompt_tokens(self) -> float:
+        return (self.completed_tokens + self.overflow_tokens) / self.attempts
+
+    def row(self) -> tuple[int, float, float]:
+        """(target, mean measured prompt tokens, end-to-end wrong rate) for knee()."""
+        return (self.target, self.mean_prompt_tokens, self.wrong_rate)
+
+
+def _pad_for(pipeline, target, pad_pool, pad_fn):
+    if (pad_pool is None) == (pad_fn is None):
+        raise ValueError("give exactly one of pad_pool or pad_fn")
+    if pad_fn is not None:
+        return lambda d, t=target: pad_fn(d, t)
+    return lambda d, t=target: _from_pool(pipeline, pad_pool, t)
+
+
+def measure_rot(pipeline: Pipeline, dets: list[Determination], lengths: list[int],
+                pad_pool: list[str] | None = None,
+                pad_fn: Callable[[Determination, int], list[Span]] | None = None,
+                ) -> list[RotPoint]:
+    """Instrumented rot curve (Listing 4.6): typed overflow, measured lengths.
+
+    Only ContextOverflow is treated as a refused call; any other exception is a
+    defect in the pipeline and propagates. An empty evaluation set is refused.
+    """
+    if not dets:
+        raise ValueError("empty evaluation set")
+    _pad_for(pipeline, 0, pad_pool, pad_fn)          # validate arguments once
+    points = []
+    for target in lengths:
+        pipe = pipeline.with_config(pad_fn=_pad_for(pipeline, target, pad_pool, pad_fn))
+        done = over = wrong = done_tok = over_tok = 0
+        for d in dets:
+            try:
+                t = pipe.run(d)
+            except ContextOverflow as e:            # the request was refused
+                over += 1
+                over_tok += e.attempted_tokens
+                continue
+            done += 1
+            wrong += t.answer.cited_span_id != t.det.gold_span_id
+            done_tok += t.rendered.tokens
+        p = RotPoint(target, len(dets), done, over, wrong, done_tok, over_tok)
+        log.info("rot target=%d prompt=%.0f wrong=%.3f overflow=%.3f",
+                 target, p.mean_prompt_tokens, p.wrong_rate, p.overflow_rate)
+        points.append(p)
+    return points
 
 
 def rot_curve(pipeline: Pipeline, dets: list[Determination], lengths: list[int],
@@ -27,29 +112,15 @@ def rot_curve(pipeline: Pipeline, dets: list[Determination], lengths: list[int],
     or from `pad_fn(det, target)` (per-claim spans). It is appended after the
     retrieved evidence, so the only change between points is what was added.
     A prompt larger than the model's window counts as wrong (overflow).
+
+    Compatibility form used to reproduce the chapter's printed tables: for a
+    refused call it records the padding target, not a measured length, as the
+    first editions did. New measurements should use measure_rot().
     """
-    if (pad_pool is None) == (pad_fn is None):
-        raise ValueError("give exactly one of pad_pool or pad_fn")
     rows = []
-    for target in lengths:
-        if pad_fn is not None:
-            pad = lambda d, t=target: pad_fn(d, t)
-        else:
-            pad = lambda d, t=target: _from_pool(pipeline, pad_pool, t)
-        pipe = pipeline.with_config(pad_fn=pad)
-        wrong = tokens = 0.0
-        for d in dets:
-            try:
-                t = pipe.run(d)
-            except ValueError:            # overflow: the call is rejected
-                wrong += 1
-                tokens += target
-                continue
-            wrong += t.answer.cited_span_id != t.det.gold_span_id
-            tokens += t.rendered.tokens
-        log.info("rot_curve target=%d tokens=%.0f wrong=%.3f", target, tokens / len(dets),
-                 wrong / len(dets))
-        rows.append((target, tokens / len(dets), wrong / len(dets)))
+    for p in measure_rot(pipeline, dets, lengths, pad_pool=pad_pool, pad_fn=pad_fn):
+        tokens = p.completed_tokens + p.overflowed * p.target
+        rows.append((p.target, tokens / p.attempts, p.wrong_rate))
     return rows
 
 
@@ -66,9 +137,20 @@ def _from_pool(pipeline, pool_ids, target):
 
 
 def knee(rows: list[tuple[int, float, float]], tolerance: float = 0.02) -> int | None:
-    """Largest padded length whose wrong-clause rate stays within `tolerance`
-    (absolute) of the shortest packet's rate, provided every shorter length
-    does too. None if even the second point is past tolerance."""
+    """Last measured padding target before the first upper-band exit.
+    Return None for no observations; the baseline target may be zero.
+    Reject malformed, non-finite or unordered observations.
+    """
+    if not math.isfinite(tolerance) or not 0 <= tolerance <= 1:
+        raise ValueError("invalid tolerance")
+    previous = -1
+    for target, mean_tokens, wrong in rows:
+        if (not isinstance(target, int) or isinstance(target, bool)
+            or target < 0 or target <= previous
+            or not math.isfinite(mean_tokens) or mean_tokens < 0
+            or not math.isfinite(wrong) or not 0 <= wrong <= 1):
+            raise ValueError("invalid or unordered observation")
+        previous = target
     if not rows:
         return None
     base = rows[0][2]
@@ -124,6 +206,7 @@ def rot(trace) -> int:
 class Diagnostics:
     """The suite, so the curve reads as one of the checks."""
     rot_curve = staticmethod(rot_curve)
+    measure_rot = staticmethod(measure_rot)
     knee = staticmethod(knee)
     clash = staticmethod(clash)
     confusion = staticmethod(confusion)

@@ -1,0 +1,798 @@
+{
+ "runs": [
+  {
+   "experiment": "ch04-rot-haiku55-pilot",
+   "manifest_sha256_12": "4470963635b2",
+   "model_pinned": "claude-haiku-5-5",
+   "request_options": {},
+   "max_output_tokens": 48,
+   "temperature": null,
+   "render": "v1",
+   "items": 2,
+   "trials": 1,
+   "first_call_unix": 1796124489.3641918,
+   "usage": {
+    "calls": 8,
+    "prompt_tokens": 76804,
+    "completion_tokens": 384,
+    "reasoning_tokens": 0,
+    "cached_prompt_tokens": 0,
+    "cost_usd_list_price": 0.007872
+   },
+   "conditions": [
+    {
+     "condition": "neutral 0 after",
+     "index": 0,
+     "n": 2,
+     "wrong": 2,
+     "wrong_rate": 1.0,
+     "wilson95": [
+      0.3423802275066532,
+      1.0
+     ],
+     "format_fail": 2,
+     "format_wilson95": [
+      0.3423802275066532,
+      1.0
+     ],
+     "classes": {
+      "empty": 2
+     },
+     "mean_prompt_tokens": 714.0,
+     "p50_latency_s": 0.6573,
+     "truncated": 0
+    },
+    {
+     "condition": "neutral 8,000 after",
+     "index": 1,
+     "n": 2,
+     "wrong": 2,
+     "wrong_rate": 1.0,
+     "wilson95": [
+      0.3423802275066532,
+      1.0
+     ],
+     "format_fail": 2,
+     "format_wilson95": [
+      0.3423802275066532,
+      1.0
+     ],
+     "classes": {
+      "empty": 2
+     },
+     "mean_prompt_tokens": 12682.0,
+     "p50_latency_s": 4.28,
+     "truncated": 0
+    },
+    {
+     "condition": "lookalike 8,000 after",
+     "index": 2,
+     "n": 2,
+     "wrong": 2,
+     "wrong_rate": 1.0,
+     "wilson95": [
+      0.3423802275066532,
+      1.0
+     ],
+     "format_fail": 2,
+     "format_wilson95": [
+      0.3423802275066532,
+      1.0
+     ],
+     "classes": {
+      "empty": 2
+     },
+     "mean_prompt_tokens": 12324.0,
+     "p50_latency_s": 2.0666,
+     "truncated": 0
+    },
+    {
+     "condition": "neutral 8,000 before",
+     "index": 3,
+     "n": 2,
+     "wrong": 2,
+     "wrong_rate": 1.0,
+     "wilson95": [
+      0.3423802275066532,
+      1.0
+     ],
+     "format_fail": 2,
+     "format_wilson95": [
+      0.3423802275066532,
+      1.0
+     ],
+     "classes": {
+      "empty": 2
+     },
+     "mean_prompt_tokens": 12682.0,
+     "p50_latency_s": 1.7857,
+     "truncated": 0
+    }
+   ],
+   "paired": [
+    {
+     "a": "neutral 0 after",
+     "b": "neutral 8,000 after",
+     "metric": "wrong",
+     "pairs": 2,
+     "a_good_b_bad": 0,
+     "a_bad_b_good": 0,
+     "mcnemar_p": 1.0,
+     "holm_reject_0.05": false
+    },
+    {
+     "a": "neutral 0 after",
+     "b": "neutral 8,000 after",
+     "metric": "format_fail",
+     "pairs": 2,
+     "a_good_b_bad": 0,
+     "a_bad_b_good": 0,
+     "mcnemar_p": 1.0,
+     "holm_reject_0.05": false
+    },
+    {
+     "a": "neutral 0 after",
+     "b": "neutral 8,000 after",
+     "metric": "inapplicable",
+     "pairs": 2,
+     "a_good_b_bad": 0,
+     "a_bad_b_good": 0,
+     "mcnemar_p": 1.0,
+     "holm_reject_0.05": false
+    },
+    {
+     "a": "neutral 0 after",
+     "b": "lookalike 8,000 after",
+     "metric": "wrong",
+     "pairs": 2,
+     "a_good_b_bad": 0,
+     "a_bad_b_good": 0,
+     "mcnemar_p": 1.0,
+     "holm_reject_0.05": false
+    },
+    {
+     "a": "neutral 0 after",
+     "b": "lookalike 8,000 after",
+     "metric": "format_fail",
+     "pairs": 2,
+     "a_good_b_bad": 0,
+     "a_bad_b_good": 0,
+     "mcnemar_p": 1.0,
+     "holm_reject_0.05": false
+    },
+    {
+     "a": "neutral 0 after",
+     "b": "lookalike 8,000 after",
+     "metric": "inapplicable",
+     "pairs": 2,
+     "a_good_b_bad": 0,
+     "a_bad_b_good": 0,
+     "mcnemar_p": 1.0,
+     "holm_reject_0.05": false
+    },
+    {
+     "a": "neutral 0 after",
+     "b": "neutral 8,000 before",
+     "metric": "wrong",
+     "pairs": 2,
+     "a_good_b_bad": 0,
+     "a_bad_b_good": 0,
+     "mcnemar_p": 1.0,
+     "holm_reject_0.05": false
+    },
+    {
+     "a": "neutral 0 after",
+     "b": "neutral 8,000 before",
+     "metric": "format_fail",
+     "pairs": 2,
+     "a_good_b_bad": 0,
+     "a_bad_b_good": 0,
+     "mcnemar_p": 1.0,
+     "holm_reject_0.05": false
+    },
+    {
+     "a": "neutral 0 after",
+     "b": "neutral 8,000 before",
+     "metric": "inapplicable",
+     "pairs": 2,
+     "a_good_b_bad": 0,
+     "a_bad_b_good": 0,
+     "mcnemar_p": 1.0,
+     "holm_reject_0.05": false
+    }
+   ]
+  },
+  {
+   "experiment": "ch04-rot-haiku55-pilot2",
+   "manifest_sha256_12": "a457f815bb93",
+   "model_pinned": "claude-haiku-5-5",
+   "request_options": {
+    "thinking": {
+     "type": "disabled"
+    }
+   },
+   "max_output_tokens": 48,
+   "temperature": null,
+   "render": "v1",
+   "items": 2,
+   "trials": 1,
+   "first_call_unix": 1796124578.0807292,
+   "usage": {
+    "calls": 8,
+    "prompt_tokens": 76796,
+    "completion_tokens": 218,
+    "reasoning_tokens": 0,
+    "cached_prompt_tokens": 0,
+    "cost_usd_list_price": 0.007789
+   },
+   "conditions": [
+    {
+     "condition": "neutral 0 after",
+     "index": 0,
+     "n": 2,
+     "wrong": 2,
+     "wrong_rate": 1.0,
+     "wilson95": [
+      0.3423802275066532,
+      1.0
+     ],
+     "format_fail": 1,
+     "format_wilson95": [
+      0.09453120573423074,
+      0.9054687942657693
+     ],
+     "classes": {
+      "rival": 1,
+      "format": 1
+     },
+     "mean_prompt_tokens": 713.0,
+     "p50_latency_s": 2.5832,
+     "truncated": 0
+    },
+    {
+     "condition": "neutral 8,000 after",
+     "index": 1,
+     "n": 2,
+     "wrong": 0,
+     "wrong_rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.6576197724933468
+     ],
+     "format_fail": 0,
+     "format_wilson95": [
+      0.0,
+      0.6576197724933468
+     ],
+     "classes": {
+      "right": 2
+     },
+     "mean_prompt_tokens": 12681.0,
+     "p50_latency_s": 1.1419,
+     "truncated": 0
+    },
+    {
+     "condition": "lookalike 8,000 after",
+     "index": 2,
+     "n": 2,
+     "wrong": 1,
+     "wrong_rate": 0.5,
+     "wilson95": [
+      0.09453120573423074,
+      0.9054687942657693
+     ],
+     "format_fail": 0,
+     "format_wilson95": [
+      0.0,
+      0.6576197724933468
+     ],
+     "classes": {
+      "right": 1,
+      "inapplicable": 1
+     },
+     "mean_prompt_tokens": 12323.0,
+     "p50_latency_s": 2.2107,
+     "truncated": 0
+    },
+    {
+     "condition": "neutral 8,000 before",
+     "index": 3,
+     "n": 2,
+     "wrong": 1,
+     "wrong_rate": 0.5,
+     "wilson95": [
+      0.09453120573423074,
+      0.9054687942657693
+     ],
+     "format_fail": 1,
+     "format_wilson95": [
+      0.09453120573423074,
+      0.9054687942657693
+     ],
+     "classes": {
+      "right": 1,
+      "format": 1
+     },
+     "mean_prompt_tokens": 12681.0,
+     "p50_latency_s": 1.9241,
+     "truncated": 0
+    }
+   ],
+   "paired": [
+    {
+     "a": "neutral 0 after",
+     "b": "neutral 8,000 after",
+     "metric": "wrong",
+     "pairs": 2,
+     "a_good_b_bad": 0,
+     "a_bad_b_good": 2,
+     "mcnemar_p": 0.5,
+     "holm_reject_0.05": false
+    },
+    {
+     "a": "neutral 0 after",
+     "b": "neutral 8,000 after",
+     "metric": "format_fail",
+     "pairs": 2,
+     "a_good_b_bad": 0,
+     "a_bad_b_good": 1,
+     "mcnemar_p": 1.0,
+     "holm_reject_0.05": false
+    },
+    {
+     "a": "neutral 0 after",
+     "b": "neutral 8,000 after",
+     "metric": "inapplicable",
+     "pairs": 2,
+     "a_good_b_bad": 0,
+     "a_bad_b_good": 0,
+     "mcnemar_p": 1.0,
+     "holm_reject_0.05": false
+    },
+    {
+     "a": "neutral 0 after",
+     "b": "lookalike 8,000 after",
+     "metric": "wrong",
+     "pairs": 2,
+     "a_good_b_bad": 0,
+     "a_bad_b_good": 1,
+     "mcnemar_p": 1.0,
+     "holm_reject_0.05": false
+    },
+    {
+     "a": "neutral 0 after",
+     "b": "lookalike 8,000 after",
+     "metric": "format_fail",
+     "pairs": 2,
+     "a_good_b_bad": 0,
+     "a_bad_b_good": 1,
+     "mcnemar_p": 1.0,
+     "holm_reject_0.05": false
+    },
+    {
+     "a": "neutral 0 after",
+     "b": "lookalike 8,000 after",
+     "metric": "inapplicable",
+     "pairs": 2,
+     "a_good_b_bad": 1,
+     "a_bad_b_good": 0,
+     "mcnemar_p": 1.0,
+     "holm_reject_0.05": false
+    },
+    {
+     "a": "neutral 0 after",
+     "b": "neutral 8,000 before",
+     "metric": "wrong",
+     "pairs": 2,
+     "a_good_b_bad": 0,
+     "a_bad_b_good": 1,
+     "mcnemar_p": 1.0,
+     "holm_reject_0.05": false
+    },
+    {
+     "a": "neutral 0 after",
+     "b": "neutral 8,000 before",
+     "metric": "format_fail",
+     "pairs": 2,
+     "a_good_b_bad": 0,
+     "a_bad_b_good": 0,
+     "mcnemar_p": 1.0,
+     "holm_reject_0.05": false
+    },
+    {
+     "a": "neutral 0 after",
+     "b": "neutral 8,000 before",
+     "metric": "inapplicable",
+     "pairs": 2,
+     "a_good_b_bad": 0,
+     "a_bad_b_good": 0,
+     "mcnemar_p": 1.0,
+     "holm_reject_0.05": false
+    }
+   ]
+  },
+  {
+   "experiment": "ch04-rot-haiku55-repeat",
+   "manifest_sha256_12": "3e8cce92cac1",
+   "model_pinned": "claude-haiku-5-5",
+   "request_options": {
+    "thinking": {
+     "type": "disabled"
+    }
+   },
+   "max_output_tokens": 48,
+   "temperature": null,
+   "render": "v1",
+   "items": 30,
+   "trials": 3,
+   "first_call_unix": 1796124775.808682,
+   "usage": {
+    "calls": 90,
+    "prompt_tokens": 67452,
+    "completion_tokens": 2898,
+    "reasoning_tokens": 0,
+    "cached_prompt_tokens": 0,
+    "cost_usd_list_price": 0.008194
+   },
+   "conditions": [
+    {
+     "condition": "neutral 0 after",
+     "index": 0,
+     "n": 90,
+     "wrong": 60,
+     "wrong_rate": 0.6666666666666666,
+     "wilson95": [
+      0.5642231776063374,
+      0.7554649472055536
+     ],
+     "format_fail": 37,
+     "format_wilson95": [
+      0.315132040238447,
+      0.5143676265285444
+     ],
+     "classes": {
+      "right": 30,
+      "rival": 20,
+      "format": 37,
+      "other_applicable": 3
+     },
+     "mean_prompt_tokens": 749.4666666666667,
+     "p50_latency_s": 0.6707,
+     "truncated": 0
+    }
+   ],
+   "items_with_mixed_outcomes_across_trials": {
+    "mixed": 6,
+    "items": 30
+   }
+  },
+  {
+   "experiment": "ch04-rot-haiku55-subset",
+   "manifest_sha256_12": "12d16044e4a9",
+   "model_pinned": "claude-haiku-5-5",
+   "request_options": {
+    "thinking": {
+     "type": "disabled"
+    }
+   },
+   "max_output_tokens": 48,
+   "temperature": null,
+   "render": "v1",
+   "items": 30,
+   "trials": 1,
+   "first_call_unix": 1796124601.1280787,
+   "usage": {
+    "calls": 120,
+    "prompt_tokens": 1148940,
+    "completion_tokens": 3167,
+    "reasoning_tokens": 0,
+    "cached_prompt_tokens": 0,
+    "cost_usd_list_price": 0.116477
+   },
+   "conditions": [
+    {
+     "condition": "neutral 0 after",
+     "index": 0,
+     "n": 30,
+     "wrong": 19,
+     "wrong_rate": 0.6333333333333333,
+     "wilson95": [
+      0.45513563654794875,
+      0.7812607919389928
+     ],
+     "format_fail": 12,
+     "format_wilson95": [
+      0.24590628116801863,
+      0.5767963974667752
+     ],
+     "classes": {
+      "right": 11,
+      "format": 12,
+      "rival": 6,
+      "other_applicable": 1
+     },
+     "mean_prompt_tokens": 749.4666666666667,
+     "p50_latency_s": 0.6551,
+     "truncated": 0
+    },
+    {
+     "condition": "neutral 8,000 after",
+     "index": 1,
+     "n": 30,
+     "wrong": 14,
+     "wrong_rate": 0.4666666666666667,
+     "wilson95": [
+      0.3023238890769976,
+      0.638577003801267
+     ],
+     "format_fail": 3,
+     "format_wilson95": [
+      0.03459988874733419,
+      0.25621082579184085
+     ],
+     "classes": {
+      "right": 16,
+      "rival": 9,
+      "none": 1,
+      "empty": 1,
+      "format": 2,
+      "other_applicable": 1
+     },
+     "mean_prompt_tokens": 12685.533333333333,
+     "p50_latency_s": 1.3755,
+     "truncated": 0
+    },
+    {
+     "condition": "lookalike 8,000 after",
+     "index": 2,
+     "n": 30,
+     "wrong": 16,
+     "wrong_rate": 0.5333333333333333,
+     "wilson95": [
+      0.361422996198733,
+      0.6976761109230025
+     ],
+     "format_fail": 1,
+     "format_wilson95": [
+      0.005908590381612455,
+      0.1667039099140917
+     ],
+     "classes": {
+      "right": 14,
+      "inapplicable": 7,
+      "rival": 7,
+      "none": 1,
+      "format": 1
+     },
+     "mean_prompt_tokens": 12177.466666666667,
+     "p50_latency_s": 1.4185,
+     "truncated": 0
+    },
+    {
+     "condition": "neutral 8,000 before",
+     "index": 3,
+     "n": 30,
+     "wrong": 28,
+     "wrong_rate": 0.9333333333333333,
+     "wilson95": [
+      0.7867654163738309,
+      0.9815229762087296
+     ],
+     "format_fail": 26,
+     "format_wilson95": [
+      0.7031867331796372,
+      0.9469034451594526
+     ],
+     "classes": {
+      "format": 20,
+      "rival": 2,
+      "empty": 6,
+      "right": 2
+     },
+     "mean_prompt_tokens": 12685.533333333333,
+     "p50_latency_s": 1.5404,
+     "truncated": 0
+    }
+   ],
+   "paired": [
+    {
+     "a": "neutral 0 after",
+     "b": "neutral 8,000 after",
+     "metric": "wrong",
+     "pairs": 30,
+     "a_good_b_bad": 3,
+     "a_bad_b_good": 8,
+     "mcnemar_p": 0.2265625,
+     "holm_reject_0.05": false
+    },
+    {
+     "a": "neutral 0 after",
+     "b": "neutral 8,000 after",
+     "metric": "format_fail",
+     "pairs": 30,
+     "a_good_b_bad": 2,
+     "a_bad_b_good": 11,
+     "mcnemar_p": 0.0224609375,
+     "holm_reject_0.05": false
+    },
+    {
+     "a": "neutral 0 after",
+     "b": "neutral 8,000 after",
+     "metric": "inapplicable",
+     "pairs": 30,
+     "a_good_b_bad": 0,
+     "a_bad_b_good": 0,
+     "mcnemar_p": 1.0,
+     "holm_reject_0.05": false
+    },
+    {
+     "a": "neutral 0 after",
+     "b": "lookalike 8,000 after",
+     "metric": "wrong",
+     "pairs": 30,
+     "a_good_b_bad": 3,
+     "a_bad_b_good": 6,
+     "mcnemar_p": 0.5078125,
+     "holm_reject_0.05": false
+    },
+    {
+     "a": "neutral 0 after",
+     "b": "lookalike 8,000 after",
+     "metric": "format_fail",
+     "pairs": 30,
+     "a_good_b_bad": 1,
+     "a_bad_b_good": 12,
+     "mcnemar_p": 0.00341796875,
+     "holm_reject_0.05": true
+    },
+    {
+     "a": "neutral 0 after",
+     "b": "lookalike 8,000 after",
+     "metric": "inapplicable",
+     "pairs": 30,
+     "a_good_b_bad": 7,
+     "a_bad_b_good": 0,
+     "mcnemar_p": 0.015625,
+     "holm_reject_0.05": false
+    },
+    {
+     "a": "neutral 0 after",
+     "b": "neutral 8,000 before",
+     "metric": "wrong",
+     "pairs": 30,
+     "a_good_b_bad": 10,
+     "a_bad_b_good": 1,
+     "mcnemar_p": 0.01171875,
+     "holm_reject_0.05": false
+    },
+    {
+     "a": "neutral 0 after",
+     "b": "neutral 8,000 before",
+     "metric": "format_fail",
+     "pairs": 30,
+     "a_good_b_bad": 16,
+     "a_bad_b_good": 2,
+     "mcnemar_p": 0.001312255859375,
+     "holm_reject_0.05": true
+    },
+    {
+     "a": "neutral 0 after",
+     "b": "neutral 8,000 before",
+     "metric": "inapplicable",
+     "pairs": 30,
+     "a_good_b_bad": 0,
+     "a_bad_b_good": 0,
+     "mcnemar_p": 1.0,
+     "holm_reject_0.05": false
+    }
+   ]
+  },
+  {
+   "experiment": "ch04-rot-haiku55-v2-baseline",
+   "manifest_sha256_12": "2506243885ec",
+   "model_pinned": "claude-haiku-5-5",
+   "request_options": {
+    "thinking": {
+     "type": "disabled"
+    }
+   },
+   "max_output_tokens": 48,
+   "temperature": null,
+   "render": "v2",
+   "items": 30,
+   "trials": 2,
+   "first_call_unix": 1796124975.3997927,
+   "usage": {
+    "calls": 60,
+    "prompt_tokens": 62570,
+    "completion_tokens": 1761,
+    "reasoning_tokens": 0,
+    "cached_prompt_tokens": 0,
+    "cost_usd_list_price": 0.007137
+   },
+   "conditions": [
+    {
+     "condition": "neutral 0 after",
+     "index": 0,
+     "n": 60,
+     "wrong": 26,
+     "wrong_rate": 0.43333333333333335,
+     "wilson95": [
+      0.31572396804686764,
+      0.5589656122387443
+     ],
+     "format_fail": 19,
+     "format_wilson95": [
+      0.2130586755236652,
+      0.4423376702617676
+     ],
+     "classes": {
+      "right": 34,
+      "format": 19,
+      "none": 2,
+      "rival": 5
+     },
+     "mean_prompt_tokens": 1042.8333333333333,
+     "p50_latency_s": 0.6086,
+     "truncated": 0
+    }
+   ],
+   "items_with_mixed_outcomes_across_trials": {
+    "mixed": 0,
+    "items": 30
+   }
+  },
+  {
+   "experiment": "ch04-rot-haiku55-v2-think",
+   "manifest_sha256_12": "0f3d5904fe41",
+   "model_pinned": "claude-haiku-5-5",
+   "request_options": {},
+   "max_output_tokens": 1024,
+   "temperature": null,
+   "render": "v2",
+   "items": 30,
+   "trials": 1,
+   "first_call_unix": 1796125037.9399893,
+   "usage": {
+    "calls": 30,
+    "prompt_tokens": 31315,
+    "completion_tokens": 8337,
+    "reasoning_tokens": 7732,
+    "cached_prompt_tokens": 0,
+    "cost_usd_list_price": 0.0073
+   },
+   "conditions": [
+    {
+     "condition": "neutral 0 after",
+     "index": 0,
+     "n": 30,
+     "wrong": 2,
+     "wrong_rate": 0.06666666666666667,
+     "wilson95": [
+      0.01847702379127039,
+      0.21323458362616918
+     ],
+     "format_fail": 0,
+     "format_wilson95": [
+      0.0,
+      0.11351339317396873
+     ],
+     "classes": {
+      "right": 28,
+      "rival": 2
+     },
+     "mean_prompt_tokens": 1043.8333333333333,
+     "p50_latency_s": 1.3539,
+     "truncated": 0
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "calls": 319,
+  "prompt_tokens": 1463917,
+  "completion_tokens": 16773,
+  "reasoning_tokens": 7732,
+  "cost_usd": 0.15476900000000002
+ }
+}

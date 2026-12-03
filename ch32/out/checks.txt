@@ -1,0 +1,8 @@
+greedy on raw scores at 1,500: wrong 913/1,000
+knapsack on raw scores at 1,500: wrong 882/1,000
+trace reasons on the full mix: document slot 6774, over cap 3, pinned 109, value per token 42
+pins and document slots alone above the 1,000-token target: 865/1,000
+packets with a value-per-token addition: 39
+lookalike endorsements per packet, tokens with handles, before document headers (mean): 521
+DET-0001: 8 spans, 1997 tokens of evidence; 3 lookalike endorsements, 729 tokens before document headers
+mean evidence tokens on the full mix: 1430

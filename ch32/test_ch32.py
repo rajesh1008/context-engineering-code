@@ -97,3 +97,15 @@ def test_a_slot_over_the_cap_is_traced_not_dropped_silently():
     big = [c(i, 900, 0.9, doc=f"END-{i}", kind="endorsement") for i in range(3)]
     spans, trace = B.Budgeter(hard_cap=2_400, floor=0.1).pack(big)
     assert len(spans) == 2 and ("s2", "over cap") in trace
+
+
+def test_checks_reproduce_quoted_counts():
+    import checks
+    text = "\n".join(checks.lines())
+    assert "greedy on raw scores at 1,500: wrong 913/1,000" in text
+    assert "knapsack on raw scores at 1,500: wrong 882/1,000" in text
+    assert "document slot 6774, over cap 3, pinned 109, value per token 42" in text
+    assert "above the 1,000-token target: 865/1,000" in text
+    assert "value-per-token addition: 39" in text
+    assert "before document headers (mean): 521" in text
+    assert "3 lookalike endorsements, 729 tokens" in text

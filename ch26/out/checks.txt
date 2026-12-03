@@ -1,0 +1,9 @@
+definition tokens get_declarations: one-liner 236  rewritten 323  added 87
+definition tokens get_claim: one-liner 149  rewritten 218  added 69
+definition tokens search: one-liner 191  rewritten 292  added 101
+k=3 choice conditional on inclusion: 91.0%
+k=3 definition-token reduction against 13,365: 87.49%
+E, 60 rewritten: 213.8M tokens a day, US$641.52 a day
+C, 12 rewritten: 43.6M tokens a day, US$130.75 a day
+wrong picks to platform tools: 281/365 = 77.0%
+exhaustive / filtered tokens: 6,327/272 = 23.3x

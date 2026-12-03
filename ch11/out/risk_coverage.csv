@@ -1,0 +1,1093 @@
+signal,coverage,risk,threshold
+vision verbalised,0.04442,0.021277,0.999
+vision verbalised,0.04631,0.020408,0.998
+vision verbalised,0.05009,0.018868,0.997
+vision verbalised,0.05198,0.018182,0.996
+vision verbalised,0.0586,0.016129,0.995
+vision verbalised,0.06427,0.014706,0.994
+vision verbalised,0.06994,0.013514,0.993
+vision verbalised,0.07656,0.012346,0.992
+vision verbalised,0.08223,0.011494,0.991
+vision verbalised,0.0879,0.021505,0.99
+vision verbalised,0.09641,0.019608,0.989
+vision verbalised,0.10397,0.018182,0.988
+vision verbalised,0.10775,0.017544,0.987
+vision verbalised,0.11531,0.016393,0.986
+vision verbalised,0.12004,0.015748,0.985
+vision verbalised,0.12476,0.015152,0.984
+vision verbalised,0.12854,0.014706,0.983
+vision verbalised,0.13422,0.014085,0.982
+vision verbalised,0.13705,0.013793,0.981
+vision verbalised,0.1465,0.012903,0.98
+vision verbalised,0.15879,0.011905,0.979
+vision verbalised,0.16163,0.011696,0.978
+vision verbalised,0.16824,0.011236,0.977
+vision verbalised,0.17486,0.010811,0.976
+vision verbalised,0.18053,0.015707,0.975
+vision verbalised,0.18904,0.015,0.974
+vision verbalised,0.19849,0.014286,0.973
+vision verbalised,0.20794,0.013636,0.972
+vision verbalised,0.21645,0.0131,0.971
+vision verbalised,0.22684,0.016667,0.97
+vision verbalised,0.23535,0.016064,0.969
+vision verbalised,0.24291,0.015564,0.968
+vision verbalised,0.25236,0.014981,0.967
+vision verbalised,0.25898,0.014599,0.966
+vision verbalised,0.2656,0.014235,0.965
+vision verbalised,0.27788,0.013605,0.964
+vision verbalised,0.29017,0.013029,0.963
+vision verbalised,0.29962,0.012618,0.962
+vision verbalised,0.31569,0.011976,0.961
+vision verbalised,0.33176,0.011396,0.96
+vision verbalised,0.34121,0.01108,0.959
+vision verbalised,0.35633,0.013263,0.958
+vision verbalised,0.36484,0.012953,0.957
+vision verbalised,0.38374,0.012315,0.956
+vision verbalised,0.4121,0.011468,0.955
+vision verbalised,0.4206,0.011236,0.954
+vision verbalised,0.43289,0.010917,0.953
+vision verbalised,0.44329,0.010661,0.952
+vision verbalised,0.45747,0.010331,0.951
+vision verbalised,0.47259,0.012,0.95
+vision verbalised,0.48204,0.011765,0.949
+vision verbalised,0.49149,0.011538,0.948
+vision verbalised,0.50567,0.011215,0.947
+vision verbalised,0.51796,0.010949,0.946
+vision verbalised,0.53025,0.010695,0.945
+vision verbalised,0.54631,0.010381,0.944
+vision verbalised,0.55671,0.010187,0.943
+vision verbalised,0.56616,0.010017,0.942
+vision verbalised,0.57561,0.009852,0.941
+vision verbalised,0.58601,0.009677,0.94
+vision verbalised,0.60113,0.009434,0.939
+vision verbalised,0.61815,0.009174,0.938
+vision verbalised,0.62949,0.009009,0.937
+vision verbalised,0.6465,0.008772,0.936
+vision verbalised,0.66068,0.008584,0.935
+vision verbalised,0.67202,0.008439,0.934
+vision verbalised,0.6862,0.008264,0.933
+vision verbalised,0.6966,0.008141,0.932
+vision verbalised,0.70699,0.008021,0.931
+vision verbalised,0.7155,0.007926,0.93
+vision verbalised,0.72117,0.007864,0.929
+vision verbalised,0.73157,0.007752,0.928
+vision verbalised,0.73913,0.007673,0.927
+vision verbalised,0.75331,0.007528,0.926
+vision verbalised,0.76087,0.008696,0.925
+vision verbalised,0.76749,0.008621,0.924
+vision verbalised,0.77883,0.008495,0.923
+vision verbalised,0.79206,0.008353,0.922
+vision verbalised,0.80435,0.009401,0.921
+vision verbalised,0.81285,0.009302,0.92
+vision verbalised,0.81947,0.009227,0.919
+vision verbalised,0.82892,0.009122,0.918
+vision verbalised,0.84026,0.010124,0.917
+vision verbalised,0.84877,0.010022,0.916
+vision verbalised,0.85444,0.009956,0.915
+vision verbalised,0.862,0.009868,0.914
+vision verbalised,0.86862,0.010881,0.913
+vision verbalised,0.87524,0.010799,0.912
+vision verbalised,0.88469,0.010684,0.911
+vision verbalised,0.89225,0.011653,0.91
+vision verbalised,0.90076,0.011542,0.909
+vision verbalised,0.90359,0.012552,0.908
+vision verbalised,0.91021,0.012461,0.907
+vision verbalised,0.91304,0.012422,0.906
+vision verbalised,0.91777,0.013388,0.905
+vision verbalised,0.92533,0.013279,0.904
+vision verbalised,0.92817,0.013238,0.903
+vision verbalised,0.93289,0.013171,0.902
+vision verbalised,0.93667,0.013118,0.901
+vision verbalised,0.94234,0.013039,0.9
+vision verbalised,0.94896,0.013944,0.899
+vision verbalised,0.94991,0.01393,0.898
+vision verbalised,0.95369,0.013875,0.897
+vision verbalised,0.95652,0.013834,0.896
+vision verbalised,0.9603,0.01378,0.895
+vision verbalised,0.96125,0.013766,0.894
+vision verbalised,0.96503,0.013712,0.893
+vision verbalised,0.96786,0.013672,0.892
+vision verbalised,0.96975,0.013645,0.891
+vision verbalised,0.9707,0.013632,0.89
+vision verbalised,0.97164,0.013619,0.889
+vision verbalised,0.97353,0.013592,0.888
+vision verbalised,0.97826,0.013527,0.887
+vision verbalised,0.98015,0.0135,0.886
+vision verbalised,0.9811,0.013487,0.885
+vision verbalised,0.98299,0.013462,0.884
+vision verbalised,0.98582,0.014382,0.883
+vision verbalised,0.98677,0.014368,0.882
+vision verbalised,0.98866,0.01434,0.881
+vision verbalised,0.9896,0.015282,0.88
+vision verbalised,0.99055,0.015267,0.878
+vision verbalised,0.99149,0.015253,0.874
+vision verbalised,0.99244,0.015238,0.873
+vision verbalised,0.99338,0.015224,0.872
+vision verbalised,0.99527,0.015195,0.87
+vision verbalised,0.99622,0.01518,0.866
+vision verbalised,0.99716,0.015166,0.863
+vision verbalised,0.99811,0.015152,0.859
+vision verbalised,0.99905,0.016083,0.846
+vision verbalised,1.0,0.016068,0.839
+vision_ocr first-token,0.19849,0.004762,0.999
+vision_ocr first-token,0.20888,0.004525,0.998
+vision_ocr first-token,0.21267,0.004444,0.997
+vision_ocr first-token,0.21645,0.004367,0.996
+vision_ocr first-token,0.21928,0.00431,0.995
+vision_ocr first-token,0.2259,0.004184,0.994
+vision_ocr first-token,0.23346,0.004049,0.993
+vision_ocr first-token,0.23913,0.003953,0.992
+vision_ocr first-token,0.24953,0.003788,0.991
+vision_ocr first-token,0.25898,0.00365,0.99
+vision_ocr first-token,0.26276,0.003597,0.989
+vision_ocr first-token,0.26843,0.003521,0.988
+vision_ocr first-token,0.27316,0.00346,0.987
+vision_ocr first-token,0.28072,0.003367,0.986
+vision_ocr first-token,0.28828,0.003279,0.985
+vision_ocr first-token,0.29773,0.003175,0.984
+vision_ocr first-token,0.30057,0.003145,0.983
+vision_ocr first-token,0.30435,0.003106,0.982
+vision_ocr first-token,0.30907,0.003058,0.981
+vision_ocr first-token,0.31947,0.002959,0.98
+vision_ocr first-token,0.32703,0.00289,0.979
+vision_ocr first-token,0.3327,0.002841,0.978
+vision_ocr first-token,0.34121,0.00277,0.977
+vision_ocr first-token,0.34972,0.002703,0.976
+vision_ocr first-token,0.35444,0.002667,0.975
+vision_ocr first-token,0.36578,0.002584,0.974
+vision_ocr first-token,0.36673,0.002577,0.973
+vision_ocr first-token,0.37335,0.002532,0.972
+vision_ocr first-token,0.37902,0.002494,0.971
+vision_ocr first-token,0.3913,0.002415,0.97
+vision_ocr first-token,0.39509,0.002392,0.969
+vision_ocr first-token,0.39887,0.00237,0.968
+vision_ocr first-token,0.40359,0.002342,0.967
+vision_ocr first-token,0.41777,0.002262,0.966
+vision_ocr first-token,0.42155,0.002242,0.965
+vision_ocr first-token,0.43667,0.002165,0.964
+vision_ocr first-token,0.4414,0.002141,0.963
+vision_ocr first-token,0.44991,0.002101,0.962
+vision_ocr first-token,0.46219,0.002045,0.961
+vision_ocr first-token,0.47164,0.002004,0.96
+vision_ocr first-token,0.4811,0.001965,0.959
+vision_ocr first-token,0.49338,0.001916,0.958
+vision_ocr first-token,0.50095,0.001887,0.957
+vision_ocr first-token,0.50662,0.001866,0.956
+vision_ocr first-token,0.51512,0.001835,0.955
+vision_ocr first-token,0.52647,0.001795,0.954
+vision_ocr first-token,0.53497,0.001767,0.953
+vision_ocr first-token,0.54159,0.001745,0.952
+vision_ocr first-token,0.55198,0.001712,0.951
+vision_ocr first-token,0.56144,0.001684,0.95
+vision_ocr first-token,0.56616,0.001669,0.949
+vision_ocr first-token,0.57372,0.001647,0.948
+vision_ocr first-token,0.58223,0.001623,0.947
+vision_ocr first-token,0.59074,0.0016,0.946
+vision_ocr first-token,0.59924,0.001577,0.945
+vision_ocr first-token,0.6087,0.001553,0.944
+vision_ocr first-token,0.61531,0.001536,0.943
+vision_ocr first-token,0.61909,0.001527,0.942
+vision_ocr first-token,0.62287,0.001517,0.941
+vision_ocr first-token,0.62665,0.001508,0.94
+vision_ocr first-token,0.63422,0.00149,0.939
+vision_ocr first-token,0.64083,0.001475,0.938
+vision_ocr first-token,0.64745,0.00146,0.937
+vision_ocr first-token,0.66068,0.001431,0.936
+vision_ocr first-token,0.66635,0.001418,0.935
+vision_ocr first-token,0.67108,0.001408,0.934
+vision_ocr first-token,0.67958,0.001391,0.933
+vision_ocr first-token,0.69093,0.001368,0.932
+vision_ocr first-token,0.69943,0.001351,0.931
+vision_ocr first-token,0.70416,0.002685,0.93
+vision_ocr first-token,0.70888,0.002667,0.929
+vision_ocr first-token,0.71456,0.002646,0.928
+vision_ocr first-token,0.71834,0.002632,0.927
+vision_ocr first-token,0.72212,0.002618,0.926
+vision_ocr first-token,0.72684,0.002601,0.925
+vision_ocr first-token,0.74102,0.003827,0.924
+vision_ocr first-token,0.74575,0.003802,0.923
+vision_ocr first-token,0.75047,0.003778,0.922
+vision_ocr first-token,0.75614,0.00375,0.921
+vision_ocr first-token,0.76371,0.003713,0.92
+vision_ocr first-token,0.77032,0.003681,0.919
+vision_ocr first-token,0.77599,0.003654,0.918
+vision_ocr first-token,0.77788,0.003645,0.917
+vision_ocr first-token,0.7845,0.003614,0.916
+vision_ocr first-token,0.79017,0.003589,0.915
+vision_ocr first-token,0.7949,0.003567,0.914
+vision_ocr first-token,0.80151,0.003538,0.913
+vision_ocr first-token,0.80529,0.003521,0.912
+vision_ocr first-token,0.80813,0.003509,0.911
+vision_ocr first-token,0.81191,0.003492,0.91
+vision_ocr first-token,0.81474,0.00348,0.909
+vision_ocr first-token,0.82042,0.003456,0.908
+vision_ocr first-token,0.82325,0.003444,0.907
+vision_ocr first-token,0.82798,0.003425,0.906
+vision_ocr first-token,0.82987,0.003417,0.905
+vision_ocr first-token,0.83365,0.003401,0.904
+vision_ocr first-token,0.83932,0.003378,0.903
+vision_ocr first-token,0.84499,0.003356,0.902
+vision_ocr first-token,0.85161,0.00333,0.901
+vision_ocr first-token,0.8535,0.003322,0.9
+vision_ocr first-token,0.85539,0.003315,0.899
+vision_ocr first-token,0.85822,0.003304,0.898
+vision_ocr first-token,0.86106,0.003293,0.897
+vision_ocr first-token,0.86389,0.003282,0.896
+vision_ocr first-token,0.86862,0.003264,0.895
+vision_ocr first-token,0.87146,0.003254,0.894
+vision_ocr first-token,0.87429,0.003243,0.893
+vision_ocr first-token,0.87807,0.003229,0.892
+vision_ocr first-token,0.8828,0.003212,0.891
+vision_ocr first-token,0.89036,0.003185,0.89
+vision_ocr first-token,0.89225,0.003178,0.889
+vision_ocr first-token,0.89887,0.003155,0.888
+vision_ocr first-token,0.9017,0.003145,0.887
+vision_ocr first-token,0.90265,0.003141,0.885
+vision_ocr first-token,0.90359,0.003138,0.884
+vision_ocr first-token,0.90737,0.003125,0.883
+vision_ocr first-token,0.91021,0.004154,0.882
+vision_ocr first-token,0.9121,0.005181,0.881
+vision_ocr first-token,0.91399,0.005171,0.88
+vision_ocr first-token,0.91588,0.00516,0.879
+vision_ocr first-token,0.91682,0.005155,0.878
+vision_ocr first-token,0.91871,0.005144,0.877
+vision_ocr first-token,0.9206,0.005133,0.876
+vision_ocr first-token,0.92344,0.005118,0.875
+vision_ocr first-token,0.93006,0.006098,0.874
+vision_ocr first-token,0.93289,0.006079,0.873
+vision_ocr first-token,0.93573,0.006061,0.871
+vision_ocr first-token,0.93667,0.006054,0.87
+vision_ocr first-token,0.93856,0.006042,0.869
+vision_ocr first-token,0.9414,0.006024,0.867
+vision_ocr first-token,0.94234,0.006018,0.866
+vision_ocr first-token,0.94329,0.006012,0.864
+vision_ocr first-token,0.94518,0.006,0.863
+vision_ocr first-token,0.94707,0.005988,0.862
+vision_ocr first-token,0.94802,0.005982,0.861
+vision_ocr first-token,0.94991,0.00597,0.859
+vision_ocr first-token,0.95085,0.005964,0.858
+vision_ocr first-token,0.9518,0.005958,0.857
+vision_ocr first-token,0.95274,0.005952,0.856
+vision_ocr first-token,0.95558,0.005935,0.855
+vision_ocr first-token,0.95652,0.005929,0.854
+vision_ocr first-token,0.95841,0.005917,0.853
+vision_ocr first-token,0.96125,0.0059,0.852
+vision_ocr first-token,0.96219,0.005894,0.85
+vision_ocr first-token,0.96314,0.005888,0.849
+vision_ocr first-token,0.96503,0.005877,0.848
+vision_ocr first-token,0.96881,0.005854,0.847
+vision_ocr first-token,0.9707,0.005842,0.844
+vision_ocr first-token,0.97353,0.005825,0.842
+vision_ocr first-token,0.97448,0.00582,0.84
+vision_ocr first-token,0.97543,0.005814,0.837
+vision_ocr first-token,0.97637,0.005808,0.836
+vision_ocr first-token,0.97732,0.005803,0.834
+vision_ocr first-token,0.97921,0.006757,0.832
+vision_ocr first-token,0.98015,0.00675,0.831
+vision_ocr first-token,0.98204,0.006737,0.829
+vision_ocr first-token,0.98299,0.006731,0.824
+vision_ocr first-token,0.98488,0.006718,0.823
+vision_ocr first-token,0.98582,0.006711,0.821
+vision_ocr first-token,0.98771,0.007656,0.817
+vision_ocr first-token,0.9896,0.007641,0.816
+vision_ocr first-token,0.99055,0.008588,0.813
+vision_ocr first-token,0.99149,0.009533,0.781
+vision_ocr first-token,0.99244,0.010476,0.762
+vision_ocr first-token,0.99338,0.011418,0.751
+vision_ocr first-token,0.99433,0.012357,0.736
+vision_ocr first-token,0.99527,0.013295,0.73
+vision_ocr first-token,0.99622,0.014231,0.722
+vision_ocr first-token,0.99716,0.015166,0.681
+vision_ocr first-token,0.99811,0.016098,0.66
+vision_ocr first-token,0.99905,0.017029,0.61
+vision_ocr first-token,1.0,0.017958,0.604
+composite gate score,0.00094,0.0,0.9978
+composite gate score,0.00188,0.0,0.9966
+composite gate score,0.00376,0.0,0.9963
+composite gate score,0.0047,0.0,0.996
+composite gate score,0.00752,0.0,0.9957
+composite gate score,0.00846,0.0,0.9948
+composite gate score,0.0094,0.0,0.9942
+composite gate score,0.01034,0.0,0.993
+composite gate score,0.01128,0.0,0.9929
+composite gate score,0.01316,0.0,0.9924
+composite gate score,0.0141,0.0,0.9918
+composite gate score,0.01504,0.0,0.9917
+composite gate score,0.01598,0.0,0.9908
+composite gate score,0.01692,0.0,0.9903
+composite gate score,0.0188,0.0,0.9897
+composite gate score,0.01974,0.0,0.9891
+composite gate score,0.02068,0.0,0.9888
+composite gate score,0.02162,0.0,0.9882
+composite gate score,0.0235,0.0,0.9879
+composite gate score,0.02444,0.0,0.9873
+composite gate score,0.02538,0.0,0.9852
+composite gate score,0.02726,0.0,0.9843
+composite gate score,0.0282,0.0,0.9841
+composite gate score,0.03008,0.0,0.984
+composite gate score,0.03289,0.0,0.9837
+composite gate score,0.03665,0.0,0.9828
+composite gate score,0.03759,0.0,0.9825
+composite gate score,0.03853,0.0,0.9822
+composite gate score,0.04323,0.0,0.9819
+composite gate score,0.04511,0.0,0.9817
+composite gate score,0.04605,0.0,0.9816
+composite gate score,0.04793,0.0,0.9813
+composite gate score,0.04887,0.0,0.9811
+composite gate score,0.04981,0.0,0.981
+composite gate score,0.05075,0.0,0.9807
+composite gate score,0.05263,0.0,0.9804
+composite gate score,0.05357,0.0,0.9803
+composite gate score,0.05451,0.0,0.9802
+composite gate score,0.05545,0.0,0.9801
+composite gate score,0.05639,0.0,0.98
+composite gate score,0.05921,0.0,0.9795
+composite gate score,0.06015,0.0,0.9794
+composite gate score,0.06109,0.0,0.9792
+composite gate score,0.06203,0.0,0.9787
+composite gate score,0.06297,0.0,0.9786
+composite gate score,0.06391,0.0,0.9783
+composite gate score,0.06579,0.0,0.9781
+composite gate score,0.06673,0.0,0.9778
+composite gate score,0.06861,0.0,0.9777
+composite gate score,0.06955,0.0,0.9776
+composite gate score,0.07049,0.0,0.9771
+composite gate score,0.07237,0.0,0.9767
+composite gate score,0.07425,0.0,0.9765
+composite gate score,0.07613,0.0,0.9762
+composite gate score,0.07707,0.0,0.9759
+composite gate score,0.07801,0.0,0.9758
+composite gate score,0.07895,0.0,0.9757
+composite gate score,0.07989,0.0,0.9756
+composite gate score,0.08083,0.0,0.9752
+composite gate score,0.08271,0.0,0.9747
+composite gate score,0.08365,0.0,0.9744
+composite gate score,0.08553,0.0,0.9741
+composite gate score,0.08647,0.0,0.9738
+composite gate score,0.08929,0.0,0.9735
+composite gate score,0.09492,0.0,0.9732
+composite gate score,0.09586,0.0,0.9729
+composite gate score,0.09868,0.0,0.9726
+composite gate score,0.09962,0.0,0.9723
+composite gate score,0.10056,0.0,0.9722
+composite gate score,0.1015,0.0,0.972
+composite gate score,0.10244,0.0,0.9719
+composite gate score,0.10432,0.0,0.9711
+composite gate score,0.10526,0.0,0.971
+composite gate score,0.10714,0.0,0.9708
+composite gate score,0.10902,0.0,0.9705
+composite gate score,0.10996,0.0,0.9702
+composite gate score,0.11184,0.0,0.97
+composite gate score,0.11278,0.0,0.9699
+composite gate score,0.11372,0.0,0.9698
+composite gate score,0.1156,0.0,0.9697
+composite gate score,0.11842,0.0,0.969
+composite gate score,0.12124,0.0,0.9687
+composite gate score,0.12218,0.0,0.9685
+composite gate score,0.12312,0.0,0.9682
+composite gate score,0.125,0.0,0.9681
+composite gate score,0.12594,0.0,0.968
+composite gate score,0.12688,0.0,0.9678
+composite gate score,0.12876,0.0,0.9675
+composite gate score,0.13064,0.0,0.9672
+composite gate score,0.13346,0.0,0.9666
+composite gate score,0.1344,0.0,0.9665
+composite gate score,0.13722,0.0,0.9661
+composite gate score,0.13816,0.0,0.966
+composite gate score,0.14192,0.0,0.9657
+composite gate score,0.1438,0.0,0.9655
+composite gate score,0.14474,0.0,0.9651
+composite gate score,0.1485,0.0,0.9648
+composite gate score,0.15038,0.0,0.9645
+composite gate score,0.15132,0.0,0.9641
+composite gate score,0.15226,0.0,0.964
+composite gate score,0.1532,0.0,0.9638
+composite gate score,0.15414,0.0,0.9637
+composite gate score,0.15508,0.0,0.9635
+composite gate score,0.15695,0.0,0.9634
+composite gate score,0.15977,0.0,0.9633
+composite gate score,0.16071,0.0,0.963
+composite gate score,0.16259,0.0,0.9624
+composite gate score,0.16353,0.0,0.9621
+composite gate score,0.16823,0.0,0.9618
+composite gate score,0.16917,0.0,0.9617
+composite gate score,0.17011,0.0,0.9613
+composite gate score,0.17293,0.0,0.9612
+composite gate score,0.17387,0.0,0.9611
+composite gate score,0.17481,0.0,0.961
+composite gate score,0.17575,0.0,0.9606
+composite gate score,0.17669,0.0,0.96
+composite gate score,0.17857,0.0,0.9599
+composite gate score,0.17951,0.0,0.9596
+composite gate score,0.18139,0.0,0.9594
+composite gate score,0.18421,0.0,0.9593
+composite gate score,0.18515,0.0,0.9592
+composite gate score,0.18703,0.0,0.9591
+composite gate score,0.18891,0.0,0.959
+composite gate score,0.19173,0.0,0.9589
+composite gate score,0.19361,0.0,0.9588
+composite gate score,0.19455,0.0,0.9586
+composite gate score,0.19549,0.0,0.9585
+composite gate score,0.19643,0.0,0.9583
+composite gate score,0.19925,0.0,0.9582
+composite gate score,0.20019,0.0,0.9581
+composite gate score,0.20207,0.0,0.9579
+composite gate score,0.20301,0.0,0.9577
+composite gate score,0.20395,0.0,0.9576
+composite gate score,0.20771,0.0,0.9573
+composite gate score,0.20865,0.0,0.957
+composite gate score,0.20959,0.0,0.9569
+composite gate score,0.21147,0.0,0.9567
+composite gate score,0.21241,0.0,0.9566
+composite gate score,0.21429,0.0,0.9565
+composite gate score,0.21711,0.0,0.9564
+composite gate score,0.21898,0.0,0.9563
+composite gate score,0.21992,0.0,0.9562
+composite gate score,0.22086,0.0,0.9561
+composite gate score,0.2218,0.0,0.9559
+composite gate score,0.22274,0.0,0.9557
+composite gate score,0.22462,0.0,0.9555
+composite gate score,0.22556,0.0,0.9554
+composite gate score,0.2265,0.0,0.9553
+composite gate score,0.22744,0.0,0.9552
+composite gate score,0.22838,0.0,0.9549
+composite gate score,0.2312,0.0,0.9547
+composite gate score,0.23308,0.0,0.9546
+composite gate score,0.23402,0.0,0.9543
+composite gate score,0.23496,0.0,0.9539
+composite gate score,0.2359,0.0,0.9536
+composite gate score,0.23684,0.0,0.9535
+composite gate score,0.23778,0.0,0.9529
+composite gate score,0.23872,0.0,0.9528
+composite gate score,0.2406,0.0,0.9522
+composite gate score,0.24154,0.0,0.952
+composite gate score,0.24248,0.0,0.9517
+composite gate score,0.24436,0.0,0.9516
+composite gate score,0.2453,0.0,0.9515
+composite gate score,0.24718,0.0,0.9513
+composite gate score,0.24812,0.0,0.9512
+composite gate score,0.24906,0.0,0.9511
+composite gate score,0.25282,0.0,0.951
+composite gate score,0.25376,0.0,0.9509
+composite gate score,0.2547,0.0,0.9507
+composite gate score,0.25658,0.0,0.9504
+composite gate score,0.25752,0.0,0.9502
+composite gate score,0.26128,0.0,0.9501
+composite gate score,0.26316,0.0,0.95
+composite gate score,0.2641,0.0,0.9497
+composite gate score,0.26598,0.0,0.9496
+composite gate score,0.26786,0.0,0.9495
+composite gate score,0.2688,0.0,0.9491
+composite gate score,0.26974,0.0,0.9489
+composite gate score,0.27162,0.0,0.9486
+composite gate score,0.2735,0.0,0.9484
+composite gate score,0.27444,0.0,0.9483
+composite gate score,0.27538,0.0,0.9482
+composite gate score,0.27632,0.0,0.9481
+composite gate score,0.27726,0.0,0.948
+composite gate score,0.2782,0.0,0.9479
+composite gate score,0.28102,0.0,0.9477
+composite gate score,0.28289,0.0,0.9473
+composite gate score,0.28477,0.0,0.9472
+composite gate score,0.28571,0.0,0.9471
+composite gate score,0.28665,0.0,0.9462
+composite gate score,0.28853,0.0,0.946
+composite gate score,0.28947,0.0,0.9459
+composite gate score,0.29041,0.0,0.9458
+composite gate score,0.29135,0.0,0.9446
+composite gate score,0.29229,0.0,0.9444
+composite gate score,0.29323,0.0,0.9443
+composite gate score,0.29417,0.0,0.9442
+composite gate score,0.29699,0.0,0.9441
+composite gate score,0.29793,0.0,0.944
+composite gate score,0.29887,0.0,0.9439
+composite gate score,0.29981,0.0,0.9438
+composite gate score,0.30263,0.0,0.9435
+composite gate score,0.30357,0.0,0.9434
+composite gate score,0.30451,0.0,0.9433
+composite gate score,0.30545,0.0,0.9431
+composite gate score,0.30639,0.0,0.9427
+composite gate score,0.30733,0.0,0.9425
+composite gate score,0.31109,0.0,0.9423
+composite gate score,0.31203,0.0,0.9419
+composite gate score,0.31297,0.0,0.9417
+composite gate score,0.31485,0.0,0.9411
+composite gate score,0.31579,0.0,0.941
+composite gate score,0.31673,0.0,0.9409
+composite gate score,0.31767,0.0,0.9408
+composite gate score,0.31861,0.0,0.9407
+composite gate score,0.31955,0.0,0.9406
+composite gate score,0.32049,0.0,0.9405
+composite gate score,0.32143,0.0,0.9402
+composite gate score,0.32237,0.0,0.9401
+composite gate score,0.32331,0.0,0.9399
+composite gate score,0.32425,0.0,0.9398
+composite gate score,0.32519,0.0,0.9397
+composite gate score,0.32707,0.0,0.9395
+composite gate score,0.32895,0.0,0.9393
+composite gate score,0.32989,0.0,0.9392
+composite gate score,0.33177,0.0,0.939
+composite gate score,0.33365,0.0,0.9389
+composite gate score,0.33459,0.0,0.9388
+composite gate score,0.33647,0.0,0.9386
+composite gate score,0.33741,0.0,0.9384
+composite gate score,0.33929,0.0,0.9382
+composite gate score,0.34023,0.0,0.9379
+composite gate score,0.34305,0.0,0.9378
+composite gate score,0.34492,0.0,0.9375
+composite gate score,0.3468,0.0,0.9373
+composite gate score,0.34774,0.0,0.9372
+composite gate score,0.35056,0.0,0.937
+composite gate score,0.35432,0.0,0.9369
+composite gate score,0.3562,0.0,0.9365
+composite gate score,0.35996,0.0,0.9363
+composite gate score,0.3609,0.0,0.9361
+composite gate score,0.36184,0.0,0.9358
+composite gate score,0.36278,0.0,0.9357
+composite gate score,0.36466,0.0,0.9355
+composite gate score,0.3656,0.0,0.9354
+composite gate score,0.36654,0.0,0.9351
+composite gate score,0.36842,0.0,0.9348
+composite gate score,0.36936,0.0,0.9346
+composite gate score,0.3703,0.0,0.9343
+composite gate score,0.37312,0.0,0.9339
+composite gate score,0.375,0.0,0.9338
+composite gate score,0.37594,0.0,0.9337
+composite gate score,0.37688,0.0,0.9335
+composite gate score,0.37876,0.0,0.9333
+composite gate score,0.38064,0.0,0.9332
+composite gate score,0.38158,0.0,0.933
+composite gate score,0.38252,0.0,0.9328
+composite gate score,0.38346,0.0,0.9327
+composite gate score,0.3844,0.0,0.9325
+composite gate score,0.38534,0.0,0.9323
+composite gate score,0.38628,0.0,0.932
+composite gate score,0.38722,0.0,0.9317
+composite gate score,0.3891,0.0,0.9312
+composite gate score,0.39286,0.0,0.9311
+composite gate score,0.39474,0.0,0.9307
+composite gate score,0.39568,0.0,0.9306
+composite gate score,0.39662,0.0,0.9305
+composite gate score,0.39756,0.0,0.9304
+composite gate score,0.3985,0.0,0.9303
+composite gate score,0.40038,0.0,0.93
+composite gate score,0.4032,0.0,0.9299
+composite gate score,0.40602,0.0,0.9298
+composite gate score,0.40695,0.0,0.9297
+composite gate score,0.40789,0.0,0.9295
+composite gate score,0.40883,0.0,0.9292
+composite gate score,0.40977,0.0,0.9285
+composite gate score,0.41071,0.0,0.9284
+composite gate score,0.41165,0.0,0.9282
+composite gate score,0.41353,0.0,0.9281
+composite gate score,0.41447,0.0,0.9274
+composite gate score,0.41541,0.0,0.9272
+composite gate score,0.41635,0.0,0.9271
+composite gate score,0.41729,0.0,0.927
+composite gate score,0.41823,0.0,0.9269
+composite gate score,0.41917,0.0,0.9267
+composite gate score,0.42011,0.0,0.9265
+composite gate score,0.42105,0.0,0.9264
+composite gate score,0.42199,0.0,0.9261
+composite gate score,0.42293,0.0,0.9257
+composite gate score,0.42387,0.0,0.9255
+composite gate score,0.42481,0.0,0.9253
+composite gate score,0.42575,0.0,0.9252
+composite gate score,0.42669,0.0,0.9251
+composite gate score,0.42763,0.0,0.9246
+composite gate score,0.42857,0.0,0.9244
+composite gate score,0.42951,0.0,0.9243
+composite gate score,0.43139,0.0,0.924
+composite gate score,0.43421,0.0,0.9239
+composite gate score,0.43609,0.0,0.9237
+composite gate score,0.43703,0.0,0.9236
+composite gate score,0.43797,0.0,0.9235
+composite gate score,0.43985,0.0,0.9233
+composite gate score,0.44079,0.0,0.923
+composite gate score,0.44173,0.0,0.9228
+composite gate score,0.44267,0.0,0.9227
+composite gate score,0.44361,0.0,0.9226
+composite gate score,0.44549,0.0,0.9225
+composite gate score,0.44643,0.0,0.9221
+composite gate score,0.44737,0.0,0.9219
+composite gate score,0.44831,0.0,0.9218
+composite gate score,0.44925,0.0,0.921
+composite gate score,0.45019,0.0,0.9208
+composite gate score,0.45113,0.0,0.9207
+composite gate score,0.45207,0.0,0.9205
+composite gate score,0.45301,0.0,0.9202
+composite gate score,0.45395,0.0,0.92
+composite gate score,0.45489,0.0,0.9199
+composite gate score,0.45583,0.0,0.9198
+composite gate score,0.45771,0.0,0.9195
+composite gate score,0.45959,0.0,0.919
+composite gate score,0.46053,0.0,0.9189
+composite gate score,0.46147,0.0,0.9187
+composite gate score,0.46617,0.0,0.9186
+composite gate score,0.46805,0.0,0.9185
+composite gate score,0.46898,0.0,0.9182
+composite gate score,0.46992,0.0,0.918
+composite gate score,0.47086,0.0,0.9179
+composite gate score,0.4718,0.0,0.9177
+composite gate score,0.47368,0.0,0.9176
+composite gate score,0.47462,0.0,0.9171
+composite gate score,0.4765,0.0,0.9169
+composite gate score,0.47744,0.0,0.9168
+composite gate score,0.47838,0.0,0.9165
+composite gate score,0.47932,0.0,0.9162
+composite gate score,0.48026,0.0,0.9161
+composite gate score,0.48214,0.0,0.9158
+composite gate score,0.48308,0.0,0.9156
+composite gate score,0.48402,0.0,0.9155
+composite gate score,0.48496,0.0,0.9154
+composite gate score,0.4859,0.0,0.9151
+composite gate score,0.48778,0.0,0.915
+composite gate score,0.48966,0.0,0.9149
+composite gate score,0.4906,0.0,0.9148
+composite gate score,0.49154,0.0,0.9147
+composite gate score,0.49342,0.0,0.9145
+composite gate score,0.49436,0.0,0.9144
+composite gate score,0.4953,0.0,0.9142
+composite gate score,0.49624,0.0,0.9141
+composite gate score,0.49718,0.0,0.9136
+composite gate score,0.49812,0.0,0.9135
+composite gate score,0.5,0.0,0.9134
+composite gate score,0.50094,0.0,0.9132
+composite gate score,0.50188,0.0,0.913
+composite gate score,0.50376,0.0,0.9124
+composite gate score,0.50658,0.0,0.9123
+composite gate score,0.50752,0.0,0.9119
+composite gate score,0.50846,0.0,0.9117
+composite gate score,0.5094,0.0,0.9116
+composite gate score,0.51222,0.0,0.9114
+composite gate score,0.5141,0.0,0.9111
+composite gate score,0.51786,0.0,0.9108
+composite gate score,0.5188,0.0,0.9103
+composite gate score,0.51974,0.0,0.9099
+composite gate score,0.52162,0.0,0.9098
+composite gate score,0.52256,0.0,0.9096
+composite gate score,0.5235,0.0,0.9095
+composite gate score,0.52632,0.0,0.9093
+composite gate score,0.52914,0.0,0.9091
+composite gate score,0.53102,0.0,0.909
+composite gate score,0.53289,0.0,0.9089
+composite gate score,0.53477,0.0,0.9088
+composite gate score,0.53759,0.0,0.9087
+composite gate score,0.53853,0.0,0.9085
+composite gate score,0.53947,0.0,0.9084
+composite gate score,0.54135,0.0,0.9081
+composite gate score,0.54229,0.0,0.908
+composite gate score,0.54511,0.0,0.9075
+composite gate score,0.54605,0.0,0.9073
+composite gate score,0.54699,0.0,0.9069
+composite gate score,0.54793,0.0,0.9068
+composite gate score,0.54887,0.0,0.9062
+composite gate score,0.54981,0.0,0.9061
+composite gate score,0.55169,0.0,0.9055
+composite gate score,0.55263,0.0,0.9054
+composite gate score,0.55357,0.0,0.9047
+composite gate score,0.55451,0.0,0.9046
+composite gate score,0.55733,0.0,0.9045
+composite gate score,0.55921,0.0,0.9043
+composite gate score,0.56015,0.0,0.9042
+composite gate score,0.56203,0.0,0.9041
+composite gate score,0.56391,0.0,0.9039
+composite gate score,0.56485,0.0,0.9038
+composite gate score,0.56579,0.0,0.9034
+composite gate score,0.56673,0.0,0.9033
+composite gate score,0.56767,0.0,0.9029
+composite gate score,0.56861,0.0,0.9026
+composite gate score,0.57143,0.0,0.9025
+composite gate score,0.57331,0.0,0.9022
+composite gate score,0.57425,0.0,0.9021
+composite gate score,0.57519,0.0,0.902
+composite gate score,0.57613,0.0,0.9019
+composite gate score,0.57707,0.0,0.9015
+composite gate score,0.57801,0.0,0.9013
+composite gate score,0.57989,0.0,0.9012
+composite gate score,0.58083,0.0,0.901
+composite gate score,0.58271,0.0,0.9008
+composite gate score,0.58365,0.0,0.9007
+composite gate score,0.58553,0.0,0.9005
+composite gate score,0.58741,0.0,0.9004
+composite gate score,0.58835,0.0,0.9003
+composite gate score,0.58929,0.0,0.9002
+composite gate score,0.59023,0.0,0.9001
+composite gate score,0.59117,0.0,0.9
+composite gate score,0.59211,0.0,0.8998
+composite gate score,0.59305,0.0,0.8994
+composite gate score,0.59398,0.0,0.8992
+composite gate score,0.59492,0.0,0.8991
+composite gate score,0.59586,0.0,0.899
+composite gate score,0.5968,0.0,0.8989
+composite gate score,0.59774,0.0,0.8988
+composite gate score,0.59868,0.0,0.8985
+composite gate score,0.59962,0.0,0.8984
+composite gate score,0.60056,0.0,0.8982
+composite gate score,0.6015,0.0,0.8979
+composite gate score,0.60244,0.0,0.8975
+composite gate score,0.60338,0.0,0.8974
+composite gate score,0.60432,0.0,0.8967
+composite gate score,0.60526,0.0,0.8965
+composite gate score,0.60714,0.0,0.8964
+composite gate score,0.60808,0.0,0.896
+composite gate score,0.60996,0.0,0.8959
+composite gate score,0.61184,0.0,0.8958
+composite gate score,0.61278,0.0,0.8957
+composite gate score,0.61466,0.0,0.8953
+composite gate score,0.6156,0.0,0.8949
+composite gate score,0.61654,0.0,0.8948
+composite gate score,0.61748,0.0,0.8942
+composite gate score,0.61842,0.0,0.8941
+composite gate score,0.6203,0.0,0.894
+composite gate score,0.62124,0.0,0.8939
+composite gate score,0.62218,0.0,0.8937
+composite gate score,0.62312,0.0,0.8934
+composite gate score,0.62406,0.0,0.8933
+composite gate score,0.625,0.0,0.893
+composite gate score,0.62594,0.0,0.8929
+composite gate score,0.62688,0.0,0.8927
+composite gate score,0.62782,0.0,0.8926
+composite gate score,0.62876,0.0,0.8923
+composite gate score,0.63064,0.0,0.8921
+composite gate score,0.63158,0.0,0.892
+composite gate score,0.63252,0.0,0.8915
+composite gate score,0.63346,0.0,0.8913
+composite gate score,0.6344,0.0,0.8912
+composite gate score,0.63534,0.0,0.8911
+composite gate score,0.63628,0.0,0.8908
+composite gate score,0.63816,0.0,0.8907
+composite gate score,0.6391,0.0,0.8906
+composite gate score,0.64004,0.0,0.8904
+composite gate score,0.64098,0.0,0.8903
+composite gate score,0.64192,0.0,0.89
+composite gate score,0.64286,0.0,0.8895
+composite gate score,0.64474,0.0,0.8893
+composite gate score,0.64568,0.0,0.8892
+composite gate score,0.64756,0.0,0.889
+composite gate score,0.6485,0.0,0.8886
+composite gate score,0.65038,0.0,0.8885
+composite gate score,0.6532,0.0,0.8884
+composite gate score,0.65414,0.0,0.8883
+composite gate score,0.65602,0.0,0.8879
+composite gate score,0.65695,0.0,0.8877
+composite gate score,0.65883,0.0,0.8875
+composite gate score,0.65977,0.0,0.8874
+composite gate score,0.66071,0.0,0.8873
+composite gate score,0.66165,0.0,0.8872
+composite gate score,0.66353,0.0,0.8871
+composite gate score,0.66447,0.0,0.887
+composite gate score,0.66541,0.0,0.8868
+composite gate score,0.66823,0.0,0.8867
+composite gate score,0.66917,0.0,0.8864
+composite gate score,0.67011,0.0,0.8863
+composite gate score,0.67199,0.0,0.8862
+composite gate score,0.67293,0.0,0.886
+composite gate score,0.67481,0.0,0.8858
+composite gate score,0.67575,0.0,0.8857
+composite gate score,0.67669,0.0,0.8854
+composite gate score,0.67763,0.0,0.8853
+composite gate score,0.67857,0.0,0.8852
+composite gate score,0.67951,0.0,0.885
+composite gate score,0.68139,0.0,0.8849
+composite gate score,0.68233,0.0,0.8847
+composite gate score,0.68327,0.0,0.8843
+composite gate score,0.68515,0.0,0.8842
+composite gate score,0.68609,0.0,0.8839
+composite gate score,0.68703,0.0,0.8835
+composite gate score,0.68797,0.0,0.8834
+composite gate score,0.68891,0.0,0.8832
+composite gate score,0.68985,0.0,0.8829
+composite gate score,0.69173,0.0,0.8828
+composite gate score,0.69267,0.0,0.8824
+composite gate score,0.69361,0.0,0.8823
+composite gate score,0.69455,0.0,0.8818
+composite gate score,0.69643,0.0,0.8815
+composite gate score,0.69925,0.0,0.8814
+composite gate score,0.70019,0.0,0.8812
+composite gate score,0.70113,0.0,0.8811
+composite gate score,0.70207,0.0,0.8809
+composite gate score,0.70301,0.0,0.8808
+composite gate score,0.70395,0.0,0.8807
+composite gate score,0.70489,0.0,0.8806
+composite gate score,0.70583,0.0,0.8799
+composite gate score,0.70677,0.0,0.8796
+composite gate score,0.70771,0.0,0.8795
+composite gate score,0.70865,0.0,0.8794
+composite gate score,0.70959,0.0,0.8793
+composite gate score,0.71053,0.0,0.8787
+composite gate score,0.71147,0.0,0.8785
+composite gate score,0.71241,0.0,0.8784
+composite gate score,0.71335,0.0,0.8782
+composite gate score,0.71429,0.0,0.8781
+composite gate score,0.71523,0.0,0.8776
+composite gate score,0.71617,0.0,0.877
+composite gate score,0.71898,0.0,0.8769
+composite gate score,0.72086,0.0,0.8761
+composite gate score,0.7218,0.0,0.8757
+composite gate score,0.72274,0.0,0.8756
+composite gate score,0.72462,0.0,0.8755
+composite gate score,0.72556,0.0,0.8752
+composite gate score,0.7265,0.0,0.8751
+composite gate score,0.72744,0.0,0.875
+composite gate score,0.72838,0.0,0.8745
+composite gate score,0.72932,0.0,0.8743
+composite gate score,0.73214,0.0,0.8742
+composite gate score,0.73308,0.0,0.8739
+composite gate score,0.73402,0.0,0.8738
+composite gate score,0.73496,0.0,0.8733
+composite gate score,0.7359,0.0,0.873
+composite gate score,0.73684,0.0,0.8729
+composite gate score,0.73778,0.0,0.8726
+composite gate score,0.73872,0.0,0.8723
+composite gate score,0.73966,0.0,0.8721
+composite gate score,0.74154,0.0,0.8718
+composite gate score,0.74342,0.0,0.8717
+composite gate score,0.74436,0.0,0.8713
+composite gate score,0.7453,0.0,0.871
+composite gate score,0.74624,0.0,0.8709
+composite gate score,0.74718,0.0,0.8703
+composite gate score,0.74812,0.0,0.8702
+composite gate score,0.74906,0.0,0.87
+composite gate score,0.75,0.0,0.8699
+composite gate score,0.75094,0.0,0.8694
+composite gate score,0.75188,0.0,0.8685
+composite gate score,0.75282,0.0,0.8683
+composite gate score,0.75376,0.0,0.8681
+composite gate score,0.7547,0.0,0.8675
+composite gate score,0.75564,0.0,0.8672
+composite gate score,0.75658,0.0,0.8666
+composite gate score,0.75752,0.0,0.8661
+composite gate score,0.75846,0.0,0.866
+composite gate score,0.7594,0.0,0.8659
+composite gate score,0.76034,0.0,0.8657
+composite gate score,0.76128,0.0,0.8656
+composite gate score,0.76316,0.0,0.8655
+composite gate score,0.7641,0.0,0.8653
+composite gate score,0.76504,0.0,0.8652
+composite gate score,0.76598,0.0,0.865
+composite gate score,0.76692,0.0,0.8649
+composite gate score,0.76786,0.0,0.8637
+composite gate score,0.76974,0.0,0.8635
+composite gate score,0.77068,0.0,0.8633
+composite gate score,0.77162,0.0,0.8632
+composite gate score,0.77256,0.0,0.8631
+composite gate score,0.7735,0.0,0.863
+composite gate score,0.77444,0.0,0.8625
+composite gate score,0.77632,0.0,0.8623
+composite gate score,0.77726,0.0,0.8621
+composite gate score,0.7782,0.0,0.8613
+composite gate score,0.78008,0.0,0.8611
+composite gate score,0.78102,0.0,0.8608
+composite gate score,0.78195,0.0,0.8607
+composite gate score,0.78289,0.0,0.8606
+composite gate score,0.78383,0.0,0.8605
+composite gate score,0.78477,0.0,0.8604
+composite gate score,0.78571,0.0,0.8603
+composite gate score,0.78665,0.0,0.8598
+composite gate score,0.78853,0.0,0.8597
+composite gate score,0.78947,0.0,0.8596
+composite gate score,0.79041,0.0,0.8594
+composite gate score,0.79323,0.0,0.8592
+composite gate score,0.79511,0.0,0.8586
+composite gate score,0.79605,0.0,0.8585
+composite gate score,0.79699,0.0,0.8584
+composite gate score,0.79793,0.0,0.8583
+composite gate score,0.79887,0.0,0.8579
+composite gate score,0.79981,0.0,0.8575
+composite gate score,0.80075,0.0,0.8573
+composite gate score,0.80357,0.0,0.8562
+composite gate score,0.80451,0.0,0.8561
+composite gate score,0.80639,0.0,0.8558
+composite gate score,0.80733,0.0,0.8557
+composite gate score,0.80921,0.0,0.8556
+composite gate score,0.81109,0.0,0.8555
+composite gate score,0.81203,0.0,0.8553
+composite gate score,0.81297,0.0,0.8545
+composite gate score,0.81391,0.0,0.8541
+composite gate score,0.81485,0.0,0.8539
+composite gate score,0.81579,0.0,0.8535
+composite gate score,0.81673,0.0,0.8534
+composite gate score,0.81767,0.0,0.8533
+composite gate score,0.81861,0.0,0.8527
+composite gate score,0.81955,0.0,0.8515
+composite gate score,0.82049,0.0,0.8514
+composite gate score,0.82143,0.0,0.8513
+composite gate score,0.82237,0.0,0.8498
+composite gate score,0.82425,0.0,0.8495
+composite gate score,0.82519,0.0,0.8494
+composite gate score,0.82613,0.0,0.8487
+composite gate score,0.82707,0.0,0.8479
+composite gate score,0.82801,0.0,0.8478
+composite gate score,0.82895,0.0,0.8473
+composite gate score,0.82989,0.0,0.8472
+composite gate score,0.83177,0.0,0.8471
+composite gate score,0.83271,0.0,0.8467
+composite gate score,0.83365,0.0,0.8462
+composite gate score,0.83459,0.0,0.8457
+composite gate score,0.83647,0.0,0.8448
+composite gate score,0.83741,0.0,0.8446
+composite gate score,0.83835,0.0,0.8444
+composite gate score,0.83929,0.0,0.8442
+composite gate score,0.84211,0.0,0.8437
+composite gate score,0.84305,0.0,0.8434
+composite gate score,0.84398,0.0,0.8427
+composite gate score,0.84492,0.0,0.8423
+composite gate score,0.84586,0.0,0.841
+composite gate score,0.8468,0.0,0.8404
+composite gate score,0.84868,0.0,0.8403
+composite gate score,0.84962,0.0,0.8402
+composite gate score,0.85056,0.0,0.8394
+composite gate score,0.8515,0.0,0.8388
+composite gate score,0.85244,0.0,0.8377
+composite gate score,0.85338,0.0,0.8375
+composite gate score,0.85432,0.0,0.8374
+composite gate score,0.85526,0.0,0.8367
+composite gate score,0.8562,0.0,0.8359
+composite gate score,0.85808,0.0,0.8349
+composite gate score,0.85902,0.0,0.8345
+composite gate score,0.85996,0.0,0.8342
+composite gate score,0.8609,0.0,0.8336
+composite gate score,0.86184,0.0,0.8326
+composite gate score,0.86278,0.0,0.8325
+composite gate score,0.86372,0.0,0.8323
+composite gate score,0.86466,0.0,0.8304
+composite gate score,0.8656,0.0,0.83
+composite gate score,0.86654,0.0,0.8297
+composite gate score,0.86748,0.0,0.8296
+composite gate score,0.86842,0.0,0.8295
+composite gate score,0.86936,0.0,0.8272
+composite gate score,0.8703,0.0,0.8268
+composite gate score,0.87124,0.0,0.8259
+composite gate score,0.87218,0.0,0.8252
+composite gate score,0.87312,0.0,0.8247
+composite gate score,0.87406,0.0,0.8241
+composite gate score,0.875,0.0,0.8231
+composite gate score,0.87594,0.0,0.8214
+composite gate score,0.87688,0.0,0.8187
+composite gate score,0.87782,0.0,0.8184
+composite gate score,0.87876,0.0,0.8167
+composite gate score,0.8797,0.0,0.8163
+composite gate score,0.88064,0.0,0.8158
+composite gate score,0.88158,0.0,0.8155
+composite gate score,0.88252,0.0,0.815
+composite gate score,0.88346,0.0,0.8148
+composite gate score,0.8844,0.0,0.8142
+composite gate score,0.88534,0.0,0.8135
+composite gate score,0.88722,0.0,0.8129
+composite gate score,0.8891,0.0,0.8092
+composite gate score,0.89004,0.0,0.8087
+composite gate score,0.89098,0.0,0.8079
+composite gate score,0.89192,0.0,0.807
+composite gate score,0.89286,0.0,0.806
+composite gate score,0.8938,0.0,0.8059
+composite gate score,0.89474,0.0,0.8038
+composite gate score,0.89568,0.0,0.8037
+composite gate score,0.89662,0.0,0.802
+composite gate score,0.89756,0.0,0.8004
+composite gate score,0.8985,0.0,0.7997
+composite gate score,0.89944,0.0,0.7976
+composite gate score,0.90038,0.0,0.7973
+composite gate score,0.90132,0.0,0.7966
+composite gate score,0.90226,0.0,0.7931
+composite gate score,0.9032,0.0,0.7927
+composite gate score,0.90414,0.0,0.7921
+composite gate score,0.90508,0.0,0.7898
+composite gate score,0.90602,0.0,0.7871
+composite gate score,0.90695,0.0,0.7835
+composite gate score,0.90789,0.0,0.7833
+composite gate score,0.90883,0.0,0.7788
+composite gate score,0.90977,0.0,0.7766
+composite gate score,0.91071,0.0,0.7661
+composite gate score,0.91165,0.0,0.7632
+composite gate score,0.91259,0.0,0.7605
+composite gate score,0.91353,0.0,0.7589
+composite gate score,0.91447,0.0,0.7384
+composite gate score,0.91541,0.0,0.7374
+composite gate score,0.91635,0.0,0.7358
+composite gate score,0.91729,0.0,0.7291
+composite gate score,0.91823,0.0,0.7246
+composite gate score,0.91917,0.0,0.7233
+composite gate score,0.92011,0.0,0.722
+composite gate score,0.92105,0.0,0.7215
+composite gate score,0.92199,0.0,0.721
+composite gate score,0.92293,0.0,0.7208
+composite gate score,0.92387,0.0,0.7189
+composite gate score,0.92481,0.001016,0.7186
+composite gate score,0.92575,0.001015,0.7124
+composite gate score,0.92669,0.001014,0.7108
+composite gate score,0.92763,0.001013,0.7066
+composite gate score,0.92857,0.001012,0.7034
+composite gate score,0.92951,0.001011,0.7019
+composite gate score,0.93139,0.001009,0.6993
+composite gate score,0.93233,0.001008,0.6974
+composite gate score,0.93327,0.001007,0.693
+composite gate score,0.93421,0.001006,0.6929
+composite gate score,0.93515,0.001005,0.6897
+composite gate score,0.93609,0.001004,0.6895
+composite gate score,0.93703,0.001003,0.6878
+composite gate score,0.93797,0.001002,0.685
+composite gate score,0.93985,0.001,0.6809
+composite gate score,0.94079,0.000999,0.6784
+composite gate score,0.94173,0.000998,0.6694
+composite gate score,0.94267,0.000997,0.669
+composite gate score,0.94361,0.000996,0.6673
+composite gate score,0.94455,0.000995,0.6664
+composite gate score,0.94549,0.000994,0.6605
+composite gate score,0.94643,0.001986,0.6587
+composite gate score,0.94737,0.001984,0.6582
+composite gate score,0.94831,0.001982,0.655
+composite gate score,0.94925,0.00198,0.6547
+composite gate score,0.95019,0.001978,0.6535
+composite gate score,0.95113,0.002964,0.6534
+composite gate score,0.95207,0.002962,0.6515
+composite gate score,0.95301,0.002959,0.6508
+composite gate score,0.95395,0.002956,0.6503
+composite gate score,0.95489,0.002953,0.6418
+composite gate score,0.95583,0.00295,0.6412
+composite gate score,0.95677,0.002947,0.6376
+composite gate score,0.95771,0.002944,0.6371
+composite gate score,0.95865,0.002941,0.6206
+composite gate score,0.95959,0.002938,0.6199
+composite gate score,0.96053,0.003914,0.5759
+composite gate score,0.96147,0.004888,0.5652
+composite gate score,0.96241,0.005859,0.5594
+composite gate score,0.96335,0.006829,0.5482
+composite gate score,0.96429,0.007797,0.5443
+composite gate score,0.96523,0.008763,0.5427
+composite gate score,0.96617,0.009728,0.5215
+composite gate score,0.96711,0.01069,0.4748
+composite gate score,0.96805,0.01068,0.2458
+composite gate score,0.96898,0.010669,0.2412
+composite gate score,0.96992,0.010659,0.2366
+composite gate score,0.97086,0.010649,0.235
+composite gate score,0.9718,0.010638,0.2347
+composite gate score,0.97274,0.010628,0.2345
+composite gate score,0.97368,0.010618,0.2333
+composite gate score,0.97462,0.010608,0.2302
+composite gate score,0.97556,0.010597,0.2235
+composite gate score,0.9765,0.010587,0.2212
+composite gate score,0.97744,0.010577,0.2211
+composite gate score,0.97932,0.010557,0.2157
+composite gate score,0.98026,0.010547,0.213
+composite gate score,0.9812,0.010536,0.2123
+composite gate score,0.98214,0.010526,0.2087
+composite gate score,0.98308,0.010516,0.2062
+composite gate score,0.98402,0.010506,0.2055
+composite gate score,0.98496,0.010496,0.2046
+composite gate score,0.9859,0.010486,0.2036
+composite gate score,0.98684,0.011429,0.1916
+composite gate score,0.98778,0.011418,0.1915
+composite gate score,0.98872,0.012357,0.1745
+composite gate score,0.98966,0.013295,0.1654
+composite gate score,0.9906,0.014231,0.1564
+composite gate score,0.99154,0.015166,0.154
+composite gate score,0.99248,0.016098,0.1537
+composite gate score,0.99342,0.017029,0.1521
+composite gate score,0.99436,0.017958,0.1515
+composite gate score,0.9953,0.017941,0.1514
+composite gate score,0.99624,0.018868,0.151
+composite gate score,0.99718,0.019793,0.147
+composite gate score,0.99812,0.020716,0.1301
+composite gate score,0.99906,0.021637,0.1264
+composite gate score,1.0,0.022556,0.1258

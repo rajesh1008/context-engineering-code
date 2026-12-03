@@ -1,0 +1,29 @@
+{
+  "experiment_id": "ch04-rot-neutral-lookalike",
+  "question": "Does wrong-clause rate rise with neutral padding, and by how much more with look-alike padding, on each pinned model?",
+  "dataset": "ch04/standin.py DETS_ALL[:100]",
+  "dataset_sha256": "2238fbb0c3f7ff7a3a660ff6a74bca5d592fae1956ac383a8d5586ac038b9778",
+  "conditions": [
+    {"padding": "neutral", "target": 0, "position": "after"},
+    {"padding": "neutral", "target": 4000, "position": "after"},
+    {"padding": "neutral", "target": 16000, "position": "after"},
+    {"padding": "neutral", "target": 32000, "position": "after"},
+    {"padding": "lookalike", "target": 4000, "position": "after"},
+    {"padding": "lookalike", "target": 16000, "position": "after"},
+    {"padding": "neutral", "target": 16000, "position": "before"}
+  ],
+  "models": [
+    {"name": "local-vllm", "adapter": "openai-compatible", "model": "REPLACE-with-pinned-local-model-id",
+     "base_url": "http://localhost:8000/v1", "api_key_env": "", "window": 32768},
+    {"name": "hosted-a", "adapter": "openai-compatible", "model": "REPLACE-with-dated-snapshot-id",
+     "base_url": "https://api.example-provider.com/v1", "api_key_env": "PROVIDER_A_API_KEY", "window": 128000,
+     "price_in_per_mtok": null, "price_out_per_mtok": null}
+  ],
+  "trials": 3,
+  "temperature": 0.0,
+  "max_output_tokens": 48,
+  "seed": 2026,
+  "metric": "wrong_clause",
+  "notes": "Template. Replace model identifiers and prices from the provider's current price list before running. Nothing has been executed with this manifest.",
+  "extra": {"items": 100}
+}

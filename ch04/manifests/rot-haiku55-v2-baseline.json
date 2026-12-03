@@ -1,0 +1,42 @@
+{
+ "experiment_id": "ch04-rot-haiku55-v2-baseline",
+ "question": "Instrument check: with the v2 rendering (cause of loss, excluded causes and precedence stated), what is the unpadded wrong-clause rate on the pinned model?",
+ "dataset": "ch04/standin.py DETS_ALL, decidable_only, first 30; rendered with real_model_rot.render_text_v2",
+ "dataset_sha256": "d72871d1b73fb34401cc772509a2b9f88530eb6eea4e58ef2d7d25711937a14e",
+ "conditions": [
+  {
+   "padding": "neutral",
+   "target": 0,
+   "position": "after"
+  }
+ ],
+ "models": [
+  {
+   "name": "claude-haiku-5-5",
+   "adapter": "anthropic",
+   "model": "claude-haiku-5-5",
+   "base_url": "https://api.anthropic.com/v1",
+   "api_key_env": "ANTHROPIC_API_KEY",
+   "window": 200000,
+   "price_in_per_mtok": 0.1,
+   "price_out_per_mtok": 0.5,
+   "price_cached_in_per_mtok": 0.01,
+   "request_options": {
+    "thinking": {
+     "type": "disabled"
+    }
+   }
+  }
+ ],
+ "trials": 2,
+ "temperature": null,
+ "max_output_tokens": 48,
+ "seed": null,
+ "metric": "wrong_clause",
+ "notes": "Executed subset of the Section 4.9 design on one hosted model. Model id as listed by the provider's /v1/models on 2026-12-01 (Claude Haiku 5.5, created 2026-10-07); prices from the provider's published price list on 2026-12-01 (prompts up to 100k tokens). temperature is omitted because the model rejects it (HTTP 400: 'temperature is deprecated for this model'), so calls sample at the provider default. Extended thinking is disabled in the request because the model otherwise spends the 48-token output budget on hidden thinking and returns no text (pilot 1, 8 of 8 calls, stop_reason max_tokens).",
+ "extra": {
+  "items": 30,
+  "render": "v2",
+  "decidable_only": true
+ }
+}

@@ -61,3 +61,12 @@ def test_lab_results_match_chapter():
     assert inj["+ get_policy kept out of scope"]["wrong"] == 6
     assert [f["wrong"] for f in r["final"]] == [6, 4, 4]
     assert r["results"]["shaped span (6 fields)"]["right"] == 1.0
+
+
+def test_checks_reproduce_derived_numbers():
+    import checks
+    text = "\n".join(checks.lines())
+    assert "get_declarations: one-liner 236  rewritten 323  added 87" in text
+    assert "conditional on inclusion: 91.0%" in text
+    assert "reduction against 13,365: 87.49%" in text
+    assert "US$130.75 a day" in text

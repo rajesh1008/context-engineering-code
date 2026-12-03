@@ -1,0 +1,7 @@
+Roof adherence (15 probes) over seeds 2026-2035: production v2.2 and release v3.2
+  v2.2 sim-large  correct of 15: [15, 15, 15, 15, 15, 15, 15, 15, 15, 15]  mean 15.0  min 15 max 15
+  v3.2 sim-large  correct of 15: [15, 15, 15, 15, 15, 15, 15, 15, 15, 15]  mean 15.0  min 15 max 15
+  v2.2 sim-mid    correct of 15: [15, 15, 15, 15, 15, 15, 15, 15, 15, 15]  mean 15.0  min 15 max 15
+  v3.2 sim-mid    correct of 15: [15, 15, 15, 15, 15, 15, 15, 15, 15, 15]  mean 15.0  min 15 max 15
+  v2.2 sim-small  correct of 15: [15, 15, 15, 15, 15, 15, 15, 15, 15, 15]  mean 15.0  min 15 max 15
+  v3.2 sim-small  correct of 15: [15, 15, 15, 14, 15, 15, 15, 15, 15, 15]  mean 14.9  min 14 max 15

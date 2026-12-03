@@ -1,0 +1,12 @@
+1. rrf: 9 reference lines (jedi); definition at contextlab/retrieval/fusion.py:9
+   vector chunks          lines 3/9  definition missing  tokens 2,968
+   keyword chunks         lines 0/9  definition missing  tokens 2,917
+   grep and read          lines 9/9  definition in  tokens 2,177
+   symbol index + graph   lines 9/9  definition in  tokens 1,964
+2. grep and read fails on 43 of 166; name matches > 3x the reference lines in 34; median matching lines among failures 55
+   median files touched per change task 3.0
+3. focused map for rrf at 250 tokens lists contextlab/tools.py: False; position - of 3
+3. focused map for rrf at 1,000 tokens lists contextlab/tools.py: False; position - of 12
+3. focused map for rrf at 1,200 tokens lists contextlab/tools.py: True; position 14 of 14
+   focused full ranking: contextlab/tools.py at position 14; top ten ['contextlab/retrieval/fusion.py', 'ch12/lab.py', 'contextlab/retrieval/pipeline.py', 'contextlab/retrieval/metrics.py', 'contextlab/retrieval/dense.py', 'contextlab/retrieval/corpus.py', 'contextlab/retrieval/text.py', 'contextlab/retrieval/index.py', 'contextlab/retrieval/rerank.py', 'ch12/real_models.py']
+   rrf reference lines in contextlab/tools.py: 2

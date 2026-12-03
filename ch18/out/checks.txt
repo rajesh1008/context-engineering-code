@@ -1,0 +1,12 @@
+top-10 results by kind, raw question:  bulletin 108, endorsement 989
+top-10 results by kind, rewritten:     bulletin 190, endorsement 896
+recall of governing endorsements, rewritten without the 'wbu' entry: 0.554
+recall of governing endorsements, rewritten with it: 0.522
+loop latency, hard claims, sequential: p50 16.90s p95 25.15s
+loop latency, hard claims, concurrent lookups within a round: p50 10.55s p95 13.60s
+mean model calls 10.49, tool calls 6.22, rounds 3.2625
+v1 wrong, v2 right: H181-075 state MN entries ['RS'] cause codes ['RS'] untrusted edge True
+v1 wrong, v2 right: H181-126 state MI entries ['RS', 'WB'] cause codes ['RS'] untrusted edge True
+v1 wrong, v2 right: H181-131 state IL entries ['RS'] cause codes ['RS'] untrusted edge True
+v1 wrong, v2 right: H181-133 state MN entries ['RS'] cause codes ['RS'] untrusted edge True
+mix: routed v2 wrong, loop right: H1000-025 state IA perils ['MD'] missing ['BUL-IA-EB-202608'] (bulletin ids end in issue year-month; graph built 2026-06-30)

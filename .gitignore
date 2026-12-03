@@ -21,3 +21,8 @@ ch05/ch05-benchmark/
 .vscode/
 *.swp
 .env
+
+# never commit API keys
+.env
+.env.*
+*.env

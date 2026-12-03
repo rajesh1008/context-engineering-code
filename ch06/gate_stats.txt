@@ -1,0 +1,35 @@
+A. Paired release comparisons against production v2.2 (simulation outcomes, exact tests)
+candidate         model      set        n  base  cand  newly wrong  newly right  exact p   gate
+v2.3              sim-large  eval      200     7    13            6            0   0.0312   BLOCK
+v2.3              sim-small  eval      200     9    16            7            0   0.0156   BLOCK
+v2.3              sim-large  hold-out   66     0     8            8            0   0.0078   BLOCK
+v2.3              sim-small  hold-out   66     2    12           10            0   0.0020   BLOCK
+v2.3b             sim-large  eval      200     7     7            0            0   1.0000   pass
+v2.3b             sim-small  eval      200     9     9            0            0   1.0000   pass
+v2.3b             sim-large  hold-out   66     0     0            0            0   1.0000   pass
+v2.3b             sim-small  hold-out   66     2     2            0            0   1.0000   pass
+v2.3b filter off  sim-large  eval      200    16    56           40            0   0.0000   BLOCK
+v2.3b filter off  sim-small  eval      200    11    39           28            0   0.0000   BLOCK
+v2.1              sim-large  eval      200     7     9            2            0   0.5000   pass
+v2.1              sim-small  eval      200     9    11            2            0   0.5000   pass
+
+Holm correction across the four v2.3 comparisons in one release decision (alpha 0.05):
+  sim-large  eval     p 0.0312  reject no-change
+  sim-small  eval     p 0.0156  reject no-change
+  sim-large  hold-out p 0.0078  reject no-change
+  sim-small  hold-out p 0.0020  reject no-change
+
+Thresholds in claims:
+  evaluation set (200): the gate blocks at a net rise of 3 claims
+  hold-out (66): the gate blocks at a net rise of 2 claims
+  exact McNemar with no newly right claims rejects at 6 newly wrong (p = 0.0312; 5 give p = 0.0625)
+Fingerprints: v2.1 334aee811204, v2.2 6bc1f97b940b, v2.3 91a37cb95c66, v2.3b b47acbb7b427
+
+B. Hypothetical sensitivity: candidate breaks each claim with probability pi, fixes none
+   pi    expected newly wrong (200 / 66)   P(block on eval)   P(block on hold-out)   P(block on either)
+  0.005     1.0 / 0.33                   0.080              0.043                 0.120
+  0.010     2.0 / 0.66                   0.323              0.141                 0.419
+  0.020     4.0 / 1.32                   0.765              0.381                 0.855
+  0.030     6.0 / 1.98                   0.941              0.593                 0.976
+  0.050    10.0 / 3.30                   0.998              0.848                 1.000
+independence assumed between the two sets; the binomial model is hypothetical, not measured

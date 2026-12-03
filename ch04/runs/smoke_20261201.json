@@ -1,0 +1,28 @@
+[
+ {
+  "model_requested": "claude-haiku-5-5",
+  "error": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"`temperature` is deprecated for this model.\"},\"request_id\":\"req_011ChavdZCcev6wYz7rnqkx9\"}",
+  "utc": "2026-12-01T11:27:14Z"
+ },
+ {
+  "model_requested": "claude-haiku-4-5-20251001",
+  "model_reported": "claude-haiku-4-5-20251001",
+  "text": "OK",
+  "prompt_tokens": 17,
+  "completion_tokens": 4,
+  "latency_s": 0.517,
+  "response_id": "msg_011ChavdaQnwE7AhT84zLtMB",
+  "utc": "2026-12-01T11:27:15Z"
+ },
+ {
+  "model_requested": "claude-haiku-5-5",
+  "temperature": "omitted",
+  "model_reported": "claude-haiku-5-5",
+  "text": "OK",
+  "prompt_tokens": 23,
+  "completion_tokens": 4,
+  "latency_s": 1.401,
+  "response_id": "msg_011Chaved25ppK3ibT7h5K4P",
+  "utc": "2026-12-01T11:27:30Z"
+ }
+]
