@@ -4,11 +4,9 @@
 
 > Information theory, Bayesian decision theory, value of information, constrained selection, sequential acquisition and optimal stopping.
 
-## Code & Modules for Chapter 02
+## Chapter 02 Source Code (`chapters/ch02/src/`)
 
-- **Legacy / core laboratory directories:** New Definitive Edition chapter
-- **Enterprise `contextlab` modules & artefacts:**
-- [`contextlab/utility.py`](../../contextlab/utility.py)
+- [`src/utility.py`](src/utility.py)
 
 ## Run Offline (Zero API Spend)
 

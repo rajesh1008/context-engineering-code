@@ -4,12 +4,14 @@
 
 > Cross-industry case studies and the integrated five-level executable mastery capstone with acceptance tests, failure injection and rubrics.
 
-## Code & Modules for Chapter 30
+## Chapter 30 Source Code (`chapters/ch30/src/`)
 
-- **Legacy / core laboratory directories:** [`ch50/`](../../ch50/)
-- **Enterprise `contextlab` modules & artefacts:**
-- [`capstone/mastery_capstone.py`](../../capstone/mastery_capstone.py)
-- [`contextlab/tests/test_enterprise_platform.py`](../../contextlab/tests/test_enterprise_platform.py)
+- [`src/cases50.py`](src/cases50.py)
+- [`src/conftest.py`](src/conftest.py)
+- [`src/lab.py`](src/lab.py)
+- [`src/test_ch50.py`](src/test_ch50.py)
+- [`src/mastery_capstone.py`](src/mastery_capstone.py)
+- [`src/test_enterprise_platform.py`](src/test_enterprise_platform.py)
 
 ## Run Offline (Zero API Spend)
 

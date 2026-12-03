@@ -4,13 +4,22 @@
 
 > Workspaces, executable MCP server/client, OAuth 2.1 RFC 8707 audience binding, no token passthrough and execution-time TOCTOU action verification.
 
-## Code & Modules for Chapter 21
+## Chapter 21 Source Code (`chapters/ch21/src/`)
 
-- **Legacy / core laboratory directories:** [`ch25/`](../../ch25/), [`ch26/`](../../ch26/)
-- **Enterprise `contextlab` modules & artefacts:**
-- [`contextlab/protocols.py`](../../contextlab/protocols.py)
-- [`contextlab/actions.py`](../../contextlab/actions.py)
-- [`contextlab/security.py`](../../contextlab/security.py)
+- [`src/ch25_checks.py`](src/ch25_checks.py)
+- [`src/ch25_conftest.py`](src/ch25_conftest.py)
+- [`src/ch25_gold_jedi.py`](src/ch25_gold_jedi.py)
+- [`src/ch25_lab.py`](src/ch25_lab.py)
+- [`src/ch25_tasks25.py`](src/ch25_tasks25.py)
+- [`src/ch25_test_ch25.py`](src/ch25_test_ch25.py)
+- [`src/ch26_checks.py`](src/ch26_checks.py)
+- [`src/ch26_conftest.py`](src/ch26_conftest.py)
+- [`src/ch26_lab.py`](src/ch26_lab.py)
+- [`src/ch26_lakeshore26.py`](src/ch26_lakeshore26.py)
+- [`src/ch26_test_ch26.py`](src/ch26_test_ch26.py)
+- [`src/protocols.py`](src/protocols.py)
+- [`src/actions.py`](src/actions.py)
+- [`src/security.py`](src/security.py)
 
 ## Run Offline (Zero API Spend)
 

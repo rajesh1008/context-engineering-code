@@ -4,12 +4,32 @@
 
 > Failure taxonomies, counterfactual diagnosis, OpenTelemetry GenAI spans, deterministic reconstruction and degraded-mode fault resilience.
 
-## Code & Modules for Chapter 27
+## Chapter 27 Source Code (`chapters/ch27/src/`)
 
-- **Legacy / core laboratory directories:** [`ch29/`](../../ch29/), [`ch30/`](../../ch30/), [`ch41/`](../../ch41/), [`ch42/`](../../ch42/)
-- **Enterprise `contextlab` modules & artefacts:**
-- [`contextlab/observability.py`](../../contextlab/observability.py)
-- [`contextlab/resilience.py`](../../contextlab/resilience.py)
+- [`src/ch29_conftest.py`](src/ch29_conftest.py)
+- [`src/ch29_lab.py`](src/ch29_lab.py)
+- [`src/ch29_ledger29.py`](src/ch29_ledger29.py)
+- [`src/ch29_standin29.py`](src/ch29_standin29.py)
+- [`src/ch29_test_ch29.py`](src/ch29_test_ch29.py)
+- [`src/ch29_tests29.py`](src/ch29_tests29.py)
+- [`src/ch30_conftest.py`](src/ch30_conftest.py)
+- [`src/ch30_lab.py`](src/ch30_lab.py)
+- [`src/ch30_lakeshore30.py`](src/ch30_lakeshore30.py)
+- [`src/ch30_scripts30.py`](src/ch30_scripts30.py)
+- [`src/ch30_signals30.py`](src/ch30_signals30.py)
+- [`src/ch30_test_ch30.py`](src/ch30_test_ch30.py)
+- [`src/ch41_conftest.py`](src/ch41_conftest.py)
+- [`src/ch41_lab.py`](src/ch41_lab.py)
+- [`src/ch41_lakeshore41.py`](src/ch41_lakeshore41.py)
+- [`src/ch41_notes41.py`](src/ch41_notes41.py)
+- [`src/ch41_questions41.py`](src/ch41_questions41.py)
+- [`src/ch41_test_ch41.py`](src/ch41_test_ch41.py)
+- [`src/ch42_conftest.py`](src/ch42_conftest.py)
+- [`src/ch42_lab.py`](src/ch42_lab.py)
+- [`src/ch42_lakeshore42.py`](src/ch42_lakeshore42.py)
+- [`src/ch42_test_ch42.py`](src/ch42_test_ch42.py)
+- [`src/observability.py`](src/observability.py)
+- [`src/resilience.py`](src/resilience.py)
 
 ## Run Offline (Zero API Spend)
 

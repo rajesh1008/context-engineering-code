@@ -4,11 +4,21 @@
 
 > Document structure, OCR, layout, evidence spans, semantic chunking, quality scoring and confidence calibration.
 
-## Code & Modules for Chapter 07
+## Chapter 07 Source Code (`chapters/ch07/src/`)
 
-- **Legacy / core laboratory directories:** [`ch10/`](../../ch10/), [`ch11/`](../../ch11/)
-- **Enterprise `contextlab` modules & artefacts:**
-- [`contextlab/knowledge_quality.py`](../../contextlab/knowledge_quality.py)
+- [`src/ch10_chunker_demo.py`](src/ch10_chunker_demo.py)
+- [`src/ch10_clauses.py`](src/ch10_clauses.py)
+- [`src/ch10_conftest.py`](src/ch10_conftest.py)
+- [`src/ch10_lab.py`](src/ch10_lab.py)
+- [`src/ch10_make_corpus.py`](src/ch10_make_corpus.py)
+- [`src/ch10_ocr_all.py`](src/ch10_ocr_all.py)
+- [`src/ch10_questions.py`](src/ch10_questions.py)
+- [`src/ch10_test_ch10.py`](src/ch10_test_ch10.py)
+- [`src/ch11_lab.py`](src/ch11_lab.py)
+- [`src/ch11_selective.py`](src/ch11_selective.py)
+- [`src/ch11_test_ch11.py`](src/ch11_test_ch11.py)
+- [`src/ch11_test_ch11_selective.py`](src/ch11_test_ch11_selective.py)
+- [`src/knowledge_quality.py`](src/knowledge_quality.py)
 
 ## Run Offline (Zero API Spend)
 

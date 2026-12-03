@@ -4,11 +4,13 @@
 
 > MVCC snapshot isolation, optimistic concurrency control, event time vs processing time watermarks, CDC and transactional outbox.
 
-## Code & Modules for Chapter 14
+## Chapter 14 Source Code (`chapters/ch14/src/`)
 
-- **Legacy / core laboratory directories:** [`ch24/`](../../ch24/)
-- **Enterprise `contextlab` modules & artefacts:**
-- [`contextlab/runtime.py`](../../contextlab/runtime.py)
+- [`src/conftest.py`](src/conftest.py)
+- [`src/lab.py`](src/lab.py)
+- [`src/lakeshore24.py`](src/lakeshore24.py)
+- [`src/test_ch24.py`](src/test_ch24.py)
+- [`src/runtime.py`](src/runtime.py)
 
 ## Run Offline (Zero API Spend)
 

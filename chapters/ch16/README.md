@@ -4,13 +4,15 @@
 
 > Unified typed ContextIR, epistemic uncertainty propagation, anti-echo-chamber lineage, incremental compilation, diffing and rollback.
 
-## Code & Modules for Chapter 16
+## Chapter 16 Source Code (`chapters/ch16/src/`)
 
-- **Legacy / core laboratory directories:** [`ch31/`](../../ch31/)
-- **Enterprise `contextlab` modules & artefacts:**
-- [`contextlab/ir.py`](../../contextlab/ir.py)
-- [`contextlab/epistemic.py`](../../contextlab/epistemic.py)
-- [`contextlab/compiler/enterprise.py`](../../contextlab/compiler/enterprise.py)
+- [`src/conftest.py`](src/conftest.py)
+- [`src/lab.py`](src/lab.py)
+- [`src/lakeshore31.py`](src/lakeshore31.py)
+- [`src/test_ch31.py`](src/test_ch31.py)
+- [`src/ir.py`](src/ir.py)
+- [`src/epistemic.py`](src/epistemic.py)
+- [`src/enterprise.py`](src/enterprise.py)
 
 ## Run Offline (Zero API Spend)
 

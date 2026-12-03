@@ -1,0 +1,56 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: lakeshore-context-platform
+  namespace: context-platform
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: lakeshore-context-platform
+  template:
+    metadata:
+      labels:
+        app: lakeshore-context-platform
+    spec:
+      securityContext:
+        runAsNonRoot: true
+        readOnlyRootFilesystem: true
+      containers:
+        - name: context-compiler
+          image: ghcr.io/lakeshore/context-platform:2.0.0
+          ports:
+            - containerPort: 8080
+          resources:
+            requests:
+              cpu: "500m"
+              memory: "512Mi"
+            limits:
+              cpu: "2000m"
+              memory: "2Gi"
+          readinessProbe:
+            httpGet:
+              path: /v1/health
+              port: 8080
+            initialDelaySeconds: 5
+            periodSeconds: 10
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: context-platform-egress-lock
+  namespace: context-platform
+spec:
+  podSelector:
+    matchLabels:
+      app: lakeshore-context-platform
+  policyTypes:
+    - Egress
+  egress:
+    - to:
+        - namespaceSelector:
+            matchLabels:
+              name: approved-model-gateway
+      ports:
+        - protocol: TCP
+          port: 443

@@ -4,11 +4,13 @@
 
 > Multimodal grounding, streaming voice barge-in, browser/computer-use context, web provenance and multilingual cross-lingual fidelity.
 
-## Code & Modules for Chapter 23
+## Chapter 23 Source Code (`chapters/ch23/src/`)
 
-- **Legacy / core laboratory directories:** [`ch19/`](../../ch19/)
-- **Enterprise `contextlab` modules & artefacts:**
-- [`contextlab/retrieval/advanced.py`](../../contextlab/retrieval/advanced.py)
+- [`src/conftest.py`](src/conftest.py)
+- [`src/lab.py`](src/lab.py)
+- [`src/lakeshore19.py`](src/lakeshore19.py)
+- [`src/test_ch19.py`](src/test_ch19.py)
+- [`src/advanced.py`](src/advanced.py)
 
 ## Run Offline (Zero API Spend)
 

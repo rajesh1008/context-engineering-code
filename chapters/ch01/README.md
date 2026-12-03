@@ -4,12 +4,26 @@
 
 > Definitions, mental models, the Lakeshore narrative, end-to-end context project and the 14-stage context compiler overview.
 
-## Code & Modules for Chapter 01
+## Chapter 01 Source Code (`chapters/ch01/src/`)
 
-- **Legacy / core laboratory directories:** [`ch01/`](../../ch01/), [`ch02/`](../../ch02/)
-- **Enterprise `contextlab` modules & artefacts:**
-- [`contextlab/ir.py`](../../contextlab/ir.py)
-- [`contextlab/compiler/enterprise.py`](../../contextlab/compiler/enterprise.py)
+- [`src/ch01_calibrate.py`](src/ch01_calibrate.py)
+- [`src/ch01_lab.py`](src/ch01_lab.py)
+- [`src/ch01_standin.py`](src/ch01_standin.py)
+- [`src/ch01_test_ch01.py`](src/ch01_test_ch01.py)
+- [`src/ch02_ablation.py`](src/ch02_ablation.py)
+- [`src/ch02_calibrate.py`](src/ch02_calibrate.py)
+- [`src/ch02_eval_probes.py`](src/ch02_eval_probes.py)
+- [`src/ch02_flag.py`](src/ch02_flag.py)
+- [`src/ch02_lab.py`](src/ch02_lab.py)
+- [`src/ch02_retrieval_modes.py`](src/ch02_retrieval_modes.py)
+- [`src/ch02_smoke.py`](src/ch02_smoke.py)
+- [`src/ch02_stage_variants.py`](src/ch02_stage_variants.py)
+- [`src/ch02_standin.py`](src/ch02_standin.py)
+- [`src/ch02_test_ch02.py`](src/ch02_test_ch02.py)
+- [`src/ch02_trace_det8.py`](src/ch02_trace_det8.py)
+- [`src/ch02_world.py`](src/ch02_world.py)
+- [`src/ir.py`](src/ir.py)
+- [`src/enterprise.py`](src/enterprise.py)
 
 ## Run Offline (Zero API Spend)
 

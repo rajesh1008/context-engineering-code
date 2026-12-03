@@ -4,11 +4,14 @@
 
 > Intent modelling, referential and temporal ambiguity, cost-sensitive clarification policies, cognitive load and conversational repair.
 
-## Code & Modules for Chapter 13
+## Chapter 13 Source Code (`chapters/ch13/src/`)
 
-- **Legacy / core laboratory directories:** [`ch27/`](../../ch27/)
-- **Enterprise `contextlab` modules & artefacts:**
-- [`contextlab/interaction.py`](../../contextlab/interaction.py)
+- [`src/conftest.py`](src/conftest.py)
+- [`src/lab.py`](src/lab.py)
+- [`src/lakeshore27.py`](src/lakeshore27.py)
+- [`src/sim27.py`](src/sim27.py)
+- [`src/test_ch27.py`](src/test_ch27.py)
+- [`src/interaction.py`](src/interaction.py)
 
 ## Run Offline (Zero API Spend)
 

@@ -4,11 +4,13 @@
 
 > Citations, attribution and model-specific representation semantics across Anthropic, OpenAI, Gemini and open-weight ChatML templates.
 
-## Code & Modules for Chapter 19
+## Chapter 19 Source Code (`chapters/ch19/src/`)
 
-- **Legacy / core laboratory directories:** [`ch28/`](../../ch28/)
-- **Enterprise `contextlab` modules & artefacts:**
-- [`contextlab/adapters.py`](../../contextlab/adapters.py)
+- [`src/conftest.py`](src/conftest.py)
+- [`src/lab.py`](src/lab.py)
+- [`src/lakeshore28.py`](src/lakeshore28.py)
+- [`src/test_ch28.py`](src/test_ch28.py)
+- [`src/adapters.py`](src/adapters.py)
 
 ## Run Offline (Zero API Spend)
 

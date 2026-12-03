@@ -1,0 +1,28 @@
+services:
+  context-platform:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    ports:
+      - "8080:8080"
+    environment:
+      CONTEXTLAB_DB: /data/context_platform.db
+      OTEL_EXPORTER_OTLP_ENDPOINT: http://otel-collector:4318
+      # Supply a runtime secret via .env or secrets manager; never commit production tokens.
+      CONTEXTLAB_DEV_TOKEN: "${CONTEXTLAB_DEV_TOKEN:-local-dev-only}"
+    volumes:
+      - context_data:/data
+    depends_on:
+      - otel-collector
+    restart: unless-stopped
+
+  otel-collector:
+    image: otel/opentelemetry-collector-contrib:0.114.0
+    ports:
+      - "4318:4318"
+    command: ["--config=/etc/otelcol/config.yaml"]
+    volumes:
+      - ./otel-collector.yaml:/etc/otelcol/config.yaml:ro
+
+volumes:
+  context_data:

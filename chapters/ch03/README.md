@@ -4,12 +4,27 @@
 
 > Tokenisation, attention, RoPE, position interpolation, attention sinks, SSM hybrids and model-specific context processing.
 
-## Code & Modules for Chapter 03
+## Chapter 03 Source Code (`chapters/ch03/src/`)
 
-- **Legacy / core laboratory directories:** [`ch03/`](../../ch03/)
-- **Enterprise `contextlab` modules & artefacts:**
-- [`contextlab/adapters.py`](../../contextlab/adapters.py)
-- [`contextlab/inference_cache.py`](../../contextlab/inference_cache.py)
+- [`src/cache_layout.py`](src/cache_layout.py)
+- [`src/cag_snapshot.py`](src/cag_snapshot.py)
+- [`src/calibrate.py`](src/calibrate.py)
+- [`src/common.py`](src/common.py)
+- [`src/embeddings.py`](src/embeddings.py)
+- [`src/experiments.py`](src/experiments.py)
+- [`src/fix_ablation.py`](src/fix_ablation.py)
+- [`src/flip_probe.py`](src/flip_probe.py)
+- [`src/kv_memory.py`](src/kv_memory.py)
+- [`src/lab.py`](src/lab.py)
+- [`src/order.py`](src/order.py)
+- [`src/run_all.py`](src/run_all.py)
+- [`src/standin.py`](src/standin.py)
+- [`src/system_turn.py`](src/system_turn.py)
+- [`src/test_ch03.py`](src/test_ch03.py)
+- [`src/tokens.py`](src/tokens.py)
+- [`src/variance.py`](src/variance.py)
+- [`src/adapters.py`](src/adapters.py)
+- [`src/inference_cache.py`](src/inference_cache.py)
 
 ## Run Offline (Zero API Spend)
 

@@ -4,11 +4,13 @@
 
 > Maturity taxonomy separating production, experimental, preprint and speculative directions: RLMs, Ring Attention, distillation and latent context.
 
-## Code & Modules for Chapter 29
+## Chapter 29 Source Code (`chapters/ch29/src/`)
 
-- **Legacy / core laboratory directories:** [`ch51/`](../../ch51/)
-- **Enterprise `contextlab` modules & artefacts:**
-- [`contextlab/benchmarks.py`](../../contextlab/benchmarks.py)
+- [`src/conftest.py`](src/conftest.py)
+- [`src/lab.py`](src/lab.py)
+- [`src/lakeshore51.py`](src/lakeshore51.py)
+- [`src/test_ch51.py`](src/test_ch51.py)
+- [`src/benchmarks.py`](src/benchmarks.py)
 
 ## Run Offline (Zero API Spend)
 

@@ -4,11 +4,17 @@
 
 > Source ownership, data contracts, six knowledge quality objectives, quarantine gates, deletion receipts and upstream defect propagation.
 
-## Code & Modules for Chapter 06
+## Chapter 06 Source Code (`chapters/ch06/src/`)
 
-- **Legacy / core laboratory directories:** [`ch09/`](../../ch09/)
-- **Enterprise `contextlab` modules & artefacts:**
-- [`contextlab/knowledge_quality.py`](../../contextlab/knowledge_quality.py)
+- [`src/bitemporal.py`](src/bitemporal.py)
+- [`src/conftest.py`](src/conftest.py)
+- [`src/fullmix.py`](src/fullmix.py)
+- [`src/inventory_lakeshore.py`](src/inventory_lakeshore.py)
+- [`src/lab.py`](src/lab.py)
+- [`src/sql_context.py`](src/sql_context.py)
+- [`src/test_ch09.py`](src/test_ch09.py)
+- [`src/test_ch09_bitemporal.py`](src/test_ch09_bitemporal.py)
+- [`src/knowledge_quality.py`](src/knowledge_quality.py)
 
 ## Run Offline (Zero API Spend)
 

@@ -4,12 +4,10 @@
 
 > Durable checkpoint-and-replay execution, idempotency keys, compensating sagas and long-output context engineering.
 
-## Code & Modules for Chapter 15
+## Chapter 15 Source Code (`chapters/ch15/src/`)
 
-- **Legacy / core laboratory directories:** New Definitive Edition chapter
-- **Enterprise `contextlab` modules & artefacts:**
-- [`contextlab/runtime.py`](../../contextlab/runtime.py)
-- [`contextlab/artifacts.py`](../../contextlab/artifacts.py)
+- [`src/runtime.py`](src/runtime.py)
+- [`src/artifacts.py`](src/artifacts.py)
 
 ## Run Offline (Zero API Spend)
 

@@ -4,11 +4,13 @@
 
 > Prompt caching, exact KV-cache mathematics (MHA/GQA/MQA/FP8), PagedAttention, SGLang RadixAttention, continuous batching and disaggregated serving.
 
-## Code & Modules for Chapter 20
+## Chapter 20 Source Code (`chapters/ch20/src/`)
 
-- **Legacy / core laboratory directories:** [`ch34/`](../../ch34/)
-- **Enterprise `contextlab` modules & artefacts:**
-- [`contextlab/inference_cache.py`](../../contextlab/inference_cache.py)
+- [`src/conftest.py`](src/conftest.py)
+- [`src/lab.py`](src/lab.py)
+- [`src/lakeshore34.py`](src/lakeshore34.py)
+- [`src/test_ch34.py`](src/test_ch34.py)
+- [`src/inference_cache.py`](src/inference_cache.py)
 
 ## Run Offline (Zero API Spend)
 

@@ -4,12 +4,22 @@
 
 > Evaluation methodology, FDR, Kish DEFF, Bayesian estimation, always-valid mSPRT, Geifman & El-Yaniv AURC, Hypothesis tests and public benchmarks.
 
-## Code & Modules for Chapter 26
+## Chapter 26 Source Code (`chapters/ch26/src/`)
 
-- **Legacy / core laboratory directories:** [`ch39/`](../../ch39/), [`ch40/`](../../ch40/), [`ch43/`](../../ch43/)
-- **Enterprise `contextlab` modules & artefacts:**
-- [`contextlab/evaluation.py`](../../contextlab/evaluation.py)
-- [`contextlab/benchmarks.py`](../../contextlab/benchmarks.py)
+- [`src/ch39_conftest.py`](src/ch39_conftest.py)
+- [`src/ch39_lab.py`](src/ch39_lab.py)
+- [`src/ch39_lakeshore39.py`](src/ch39_lakeshore39.py)
+- [`src/ch39_test_ch39.py`](src/ch39_test_ch39.py)
+- [`src/ch40_conftest.py`](src/ch40_conftest.py)
+- [`src/ch40_lab.py`](src/ch40_lab.py)
+- [`src/ch40_lakeshore40.py`](src/ch40_lakeshore40.py)
+- [`src/ch40_test_ch40.py`](src/ch40_test_ch40.py)
+- [`src/ch43_conftest.py`](src/ch43_conftest.py)
+- [`src/ch43_lab.py`](src/ch43_lab.py)
+- [`src/ch43_lakeshore43.py`](src/ch43_lakeshore43.py)
+- [`src/ch43_test_ch43.py`](src/ch43_test_ch43.py)
+- [`src/evaluation.py`](src/evaluation.py)
+- [`src/benchmarks.py`](src/benchmarks.py)
 
 ## Run Offline (Zero API Spend)
 

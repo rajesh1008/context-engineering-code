@@ -4,12 +4,10 @@
 
 > Formal context contracts, partial orders, tenant noninterference, bounded model checking, SHACL and TLA+ verification.
 
-## Code & Modules for Chapter 17
+## Chapter 17 Source Code (`chapters/ch17/src/`)
 
-- **Legacy / core laboratory directories:** New Definitive Edition chapter
-- **Enterprise `contextlab` modules & artefacts:**
-- [`contextlab/constraints.py`](../../contextlab/constraints.py)
-- [`specs/ContextAdmission.tla`](../../specs/ContextAdmission.tla)
+- [`src/constraints.py`](src/constraints.py)
+- [`src/ContextAdmission.tla`](src/ContextAdmission.tla)
 
 ## Run Offline (Zero API Spend)
 
