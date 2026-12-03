@@ -105,7 +105,7 @@ class EnterpriseContextCompiler:
         # Preserve tier-first deterministic ordering: tier 0 policy -> tier 1 skills/demos -> tier 2 facts -> tier 3 hypotheses
         chosen_records = sorted(
             [by_id[rid] for rid in selected_set],
-            key=lambda r: (r.tier or 2, not r.mandatory, r.provenance.authority_rank if r.provenance else 99, r.record_id),
+            key=lambda r: (r.tier if r.tier is not None else 2, not r.mandatory, r.provenance.authority_rank if r.provenance else 99, r.record_id),
         )
         optimised_ir = admitted_ir.with_(records=chosen_records, pass_name=opt_pass)
 

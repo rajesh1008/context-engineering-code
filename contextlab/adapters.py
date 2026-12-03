@@ -69,9 +69,9 @@ def compile_to_target(
     if target not in _TOKEN_MULTIPLIERS:
         raise ValueError(f"Unsupported target family: {target!r}")
 
-    tier0 = [r for r in ir.records if (r.tier or 2) == 0]
-    tier1 = [r for r in ir.records if (r.tier or 2) == 1]
-    tier2 = [r for r in ir.records if (r.tier or 2) >= 2]
+    tier0 = [r for r in ir.records if (r.tier if r.tier is not None else 2) == 0]
+    tier1 = [r for r in ir.records if (r.tier if r.tier is not None else 2) == 1]
+    tier2 = [r for r in ir.records if (r.tier if r.tier is not None else 2) >= 2]
 
     sys_text = "\n\n".join(r.text for r in tier0)
     dev_text = "\n\n".join(r.text for r in tier1)
